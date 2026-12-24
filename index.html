@@ -1,79 +1,155 @@
 <!DOCTYPE html><html lang="en"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Uvanetra India | Your future, simplified.</title>
-<meta property="og:title" content="Uvanetra India">
+<title>Uvanetra | Find your course. Find your college.</title>
+<meta property="og:title" content="Uvanetra Student Counselling">
 <meta property="og:image" content="https://uvanetra.com/assets/IMG-20261224-WA8774.jpg">
 <link rel="icon" href="assets/IMG-20261224-WA8774.jpg">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:Inter,Arial}
-body{background:#f7f1e8;color:#17101f;max-width:520px;margin:auto}
-header{display:flex;padding:20px}.logo{font:700 34px "Playfair Display";color:#3b1470}
-.logo i{color:#c9a24b}.logo small{display:block;font:600 9px Inter;letter-spacing:6px;color:#c9a24b;margin-left:42px}
-.av{margin-left:auto;width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,#3b1470,#c9a24b);border:2px solid #c9a24b}
-main{padding:10px 20px 110px}h1{font:600 50px/1.05 "Playfair Display"}
-h1:after{content:"";display:block;width:170px;height:3px;background:#c9a24b;margin-top:10px}
-.sub{color:#5d5566;line-height:1.55;margin:14px 0}
-.search{display:flex;background:#fff;border:1px solid #eadfc9;border-radius:18px;padding:6px;margin:20px 0}
-.search input{flex:1;border:0;outline:0;padding:12px;min-width:0;background:none}
-.search button{background:#3b1470;color:#fff;border:0;border-radius:14px;padding:0 20px}
-.tog{display:flex;background:#e9e1f2;border-radius:16px;padding:5px}
-.tog button{flex:1;border:0;background:none;padding:13px;border-radius:12px;font-weight:700;color:#666}
-.tog .on{background:#fff;color:#3b1470}
-h2{font:600 27px "Playfair Display";margin:28px 0 14px}
-.streams{display:grid;grid-template-columns:repeat(5,1fr);gap:9px}
-.st{background:#fffdf8;border:1px solid #eadfc9;border-radius:16px;padding:16px 3px;text-align:center;cursor:pointer}
-.st span{display:block;font-size:27px;color:#3b1470;margin-bottom:8px}.st b{font-size:12px}.st small{display:block;font-size:10px;color:#888}
-.ai{background:radial-gradient(circle at 85% 30%,#7c3aed,#2a0a54 65%);color:#fff;border-radius:24px;padding:24px;margin-top:26px}
-.ai h2{margin:0 0 8px}.ai i{color:#e8c87a}.ai p{color:#e9e1f2}
-.ai button{background:#fff;color:#2a0a54;border:0;padding:12px 20px;border-radius:30px;font-weight:700;margin-top:16px}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#f4fbfb;color:#0a2540;max-width:520px;margin:auto}
+header{display:flex;align-items:center;padding:18px 20px;background:#fff}
+.logo{font-size:28px;font-weight:800;color:#0a2540}.logo i{color:#0e8a8a;font-style:normal}
+.logo small{display:block;font-size:8px;letter-spacing:3px;color:#667}
+.lang{margin-left:auto;background:#0a2540;color:#fff;border:0;padding:9px 14px;border-radius:10px;font-weight:700}
+main{padding:20px 20px 120px}
+h1{font-size:42px;line-height:1.12}h1 span{color:#0e8a8a;text-decoration:underline}
+.sub{color:#556;line-height:1.55;margin:14px 0}
+.search{display:flex;background:#fff;border:1px solid #d7ecec;border-radius:16px;padding:6px;margin:20px 0;box-shadow:0 8px 24px #0a254014}
+.search input{flex:1;border:0;outline:0;padding:12px;min-width:0}
+.search button{background:#0e8a8a;color:#fff;border:0;border-radius:12px;padding:0 22px;font-weight:700}
+.trust{display:flex;justify-content:space-between;font-size:12px;font-weight:700;color:#0a2540;margin-bottom:20px}
+.big{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.bigcard{background:linear-gradient(135deg,#0a2540,#0e8a8a);color:#fff;border-radius:20px;padding:22px;cursor:pointer;min-height:170px}
+.bigcard h3{font-size:26px;margin:14px 0 8px}.bigcard p{font-size:13px;line-height:1.5;opacity:.9}
+.bigcard b{display:inline-block;background:#fff;color:#0a2540;padding:9px 16px;border-radius:30px;margin-top:16px;font-size:13px}
+.row{display:flex;justify-content:space-between;align-items:center;margin:28px 0 14px}
+h2{font-size:24px}.row a{color:#0e8a8a;font-weight:700;font-size:14px;cursor:pointer}
+.paths{display:grid;grid-template-columns:repeat(4,1fr);gap:11px}
+.path{background:#fff;border:1px solid #e2f0f0;border-radius:16px;padding:16px 3px;text-align:center;cursor:pointer;color:#0a2540}
+.path span{display:flex;align-items:center;justify-content:center;width:52px;height:52px;margin:0 auto 9px;border-radius:50%;background:#e0f5f5;font-size:25px}
+.path b{font-size:12px}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.card{background:#fff;border:1px solid #eadfc9;border-radius:18px;padding:18px;margin-bottom:12px;cursor:pointer}
-.card b{color:#3b1470}.card p{color:#888;font-size:13px;margin-top:5px;line-height:1.5}
-.col{background:#fff;border-radius:18px;overflow:hidden;cursor:pointer}
-.ph{height:100px;background:linear-gradient(135deg,#3b1470,#c9a24b)}.ph.g{background:linear-gradient(135deg,#14532d,#c9a24b)}
-.col div{padding:13px}.col p{font-size:12px;color:#888;margin:4px 0}
-.back{background:none;border:0;color:#3b1470;font-weight:700;font-size:16px;margin-bottom:14px}
-.view{width:100%;background:#f3edff;color:#3b1470;border:0;padding:15px;border-radius:16px;font-weight:700;margin-bottom:14px}
+.card{background:#fff;border:1px solid #e2f0f0;border-radius:18px;padding:18px;margin-bottom:12px;cursor:pointer}
+.card b{color:#0a2540}.card p{color:#778;font-size:13px;margin-top:5px;line-height:1.5}
+.col{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 8px 24px #0a254014;cursor:pointer}
+.ph{height:105px;background:linear-gradient(135deg,#0a2540,#0e8a8a)}.ph.g{background:linear-gradient(135deg,#14532d,#0e8a8a)}
+.col div{padding:14px}.col p{font-size:12px;color:#778;margin:5px 0}
+.pill{background:#e8f4ff;color:#0a2540;font-size:11px;padding:5px 9px;border-radius:8px;font-weight:700}
+.back{background:none;border:0;color:#0e8a8a;font-weight:800;font-size:16px;margin-bottom:14px}
+.view{width:100%;background:#e0f5f5;color:#0a6b6b;border:0;padding:15px;border-radius:16px;font-weight:800;margin-bottom:14px}
 .hide{display:none}.tags{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
-.tag{background:#fff;border:1px solid #eadfc9;color:#3b1470;padding:7px 11px;border-radius:20px;font-size:12px;font-weight:600}
-nav{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:100%;max-width:520px;background:#fffdf8;border-top:1px solid #eadfc9;display:flex;padding:10px 8px 16px}
-nav button{flex:1;background:none;border:0;color:#888;font-size:12px}nav span{display:block;font-size:21px}
-nav .on{color:#3b1470;font-weight:700}
-.quick{display:flex;flex-wrap:wrap;gap:9px}.quick button{background:#fff;border:1px solid #3b1470;color:#3b1470;padding:10px 15px;border-radius:30px;font-weight:700}
-.bub{background:#f3edff;border-radius:18px;padding:15px;margin-bottom:16px;line-height:1.6}
-@media(max-width:420px){h1{font-size:43px}.streams{grid-template-columns:repeat(3,1fr)}}
+.tag{background:#e0f5f5;color:#0a6b6b;padding:7px 11px;border-radius:20px;font-size:12px;font-weight:700}
+.cta{display:flex;gap:12px;margin-top:24px}
+.cta button{flex:1;padding:16px;border-radius:16px;font-weight:800;font-size:15px;cursor:pointer}
+.talk{background:#fff;border:2px solid #0e8a8a;color:#0a2540}
+.apply{background:linear-gradient(90deg,#0e8a8a,#0a2540);border:0;color:#fff}
+nav{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:100%;max-width:520px;background:#fff;border-top:1px solid #e2f0f0;display:flex;padding:10px 8px 16px}
+nav button{flex:1;background:none;border:0;color:#667;font-size:12px}nav span{display:block;font-size:21px}
+nav .on{color:#0e8a8a;font-weight:800}
+.quick{display:flex;flex-wrap:wrap;gap:9px}.quick button{background:#fff;border:1px solid #0e8a8a;color:#0a6b6b;padding:10px 15px;border-radius:30px;font-weight:700}
+.bub{background:#e0f5f5;border-radius:18px;padding:15px;margin-bottom:16px;line-height:1.6}
 </style></head><body>
-<header><div class="logo"><i>U</i> Uvanetra<small>INDIA</small></div><div class="av"></div></header>
+<header><div class="logo"><i>U</i> Uvanetra<small>STUDENT COUNSELLING</small></div>
+<button class="lang">EN / తెలుగు</button></header>
 <main id="app"></main>
 <nav><button class="on" onclick="home(this)"><span>⌂</span>Home</button>
-<button onclick="chat(this)"><span>◍</span>Chat</button>
 <button onclick="cols(this)"><span>▦</span>Colleges</button>
-<button onclick="simple('Saved',this)"><span>♡</span>Saved</button>
+<button onclick="courses(this)"><span>▤</span>Courses</button>
 <button onclick="simple('Profile',this)"><span>◎</span>Profile</button></nav>
 <script>
 const D={
-Science:["⚛","PCM • PCB","JEE, NEET, EAMCET paths",["PCM / MPC","PCB / BiPC","PCMB"]],
-"PCM / MPC":["","","Trades first, Intermediate colleges only",["Engineering","Architecture","Defence","Data Science"],["Sri Chaitanya","Narayana","Vivekananda Junior College"]],
-Engineering:["⚙","B.Tech","Branches first, colleges second",["CSE","ECE","Mechanical","Civil","EEE"],["IIT Hyderabad","NIT Warangal","VNR VJIET","IIIT Hyderabad"],["AI / ML","Data Science","IT","Chemical","Aeronautical","Biotechnology","Automobile","Aerospace"]],
-Architecture:["","","Trades first, colleges second",["B.Arch","Interior Design","Landscape","Urban Planning","Conservation"],["SPA Delhi","CEPT Ahmedabad","Manipal"]],
-Defence:["","","Trades first, academies second",["Army","Navy","Air Force","NDA","CDS","AFCAT"],["NDA Pune","IMA Dehradun","Indian Naval Academy"]],
-"Data Science":["","","Trades first, colleges second",["Data Analyst","AI / ML","Data Engineering","Business Analytics","MLOps"],["IIT Bombay","IIT Delhi","IIIT Hyderabad"]],
-"PCB / BiPC":["","","Trades first, Intermediate colleges only",["Doctor","Dentist","BPT (Physiotherapy)","Pharmacy","Nursing","Agriculture"],["Sri Chaitanya","Narayana","Government Intermediate"]],
-Doctor:["","","Specialisations first, colleges second",["General Medicine","Surgery","Cardiology","Neurology","Paediatrics","Orthopaedics"],["AIIMS New Delhi","AIIMS Hyderabad","Kasturba Medical College"]],
-Dentist:["","","BDS specialisations first",["Oral Surgery","Orthodontics","Cosmetic","Endodontics","Paediatric","Periodontics"],["AIIMS Delhi","Manipal Dental","SRM Dental"]],
-"BPT (Physiotherapy)":["","","Specialisations first",["Sports Physio","Neuro Physio","Ortho Physio","Cardio Physio","Rehab Physio","Paediatric Physio"],["Manipal","KLE Belagavi","SRM Chennai","KIMS Hyderabad"]],
-Pharmacy:["","","Trades first, colleges second",["Clinical Pharmacy","Industrial Pharmacy","Research","Quality"],["NIPER Hyderabad","Manipal","JSS Mysuru"]],
-Nursing:["","","Trades first, colleges second",["ICU","Emergency","OT","Community","Mental Health"],["AIIMS New Delhi","Manipal Nursing","Christian Medical College"]],
-Agriculture:["","","Trades first, colleges second",["Agronomy","Horticulture","Soil Science","Agribusiness","Plant Breeding"],["ICAR-IARI Delhi","Punjab Agricultural University","TNAU Coimbatore"]],
-PCMB:["","","MPC + BiPC all trades, Intermediate colleges",["Engineering","Doctor","Data Science","BPT (Physiotherapy)","Architecture","Defence","Pharmacy"],["Sri Chaitanya","Narayana"]],
-Commerce:["▥","Accounts • Eco","CEC / MEC, trades first",["CA","CS","Banking","Business","Finance"],["CEC / MEC Intermediate Colleges"]],
-CA:["","","Trades first, institutes second",["Audit","Taxation","Accounting","Finance","Consulting"],["ICAI Delhi","ICAI Hyderabad","ICAI Chennai"]],
-CS:["","","Trades first, institutes second",["Corporate Law","Compliance","Governance","Secretarial","Legal"],["ICSI Delhi","ICSI Chennai","ICSI Mumbai"]],
-Banking:["","","Trades first",["Retail Banking","Investment Banking","Loans","Credit Risk","Treasury"]],
-Business:["","","Trades first, BBA colleges",["Marketing","HR","Operations","Entrepreneurship","Sales"]],
-Finance:["","","Trades first",["Investment","Stock Market","Financial Analyst","Insurance","Wealth Management"]],
-Arts:["🎨","History • Lit.","Trades first, Intermediate colleges",["UPSC","Law","Design","Journalism","Psychology"],["Arts Intermediate Colleges"]],
-UPSC:["","","Trades first",["IAS","IPS","IFS","IRS","State PSC"]],
-Law:["","","Trades first, NLU colleges",["Advocate","Corporate Law","Criminal Law","Judge","Legal Advisor"]],
-Design:["","","Trades first",["UI / UX","Graphic","
+Science:["⚗","JEE, NEET, EAMCET paths",["PCM / MPC","PCB / BiPC","PCMB"]],
+"PCM / MPC":["","Trades first, Intermediate colleges only",["Engineering","Architecture","Defence","Data Science"],["Sri Chaitanya","Narayana","Vivekananda Junior College"]],
+Engineering:["⚙","Branches first, colleges second",["CSE","ECE","Mechanical","Civil","EEE"],["IIT Hyderabad","NIT Warangal","VNR VJIET","CBIT Hyderabad"],["AI / ML","Data Science","IT","Chemical","Aeronautical","Biotechnology","Automobile","Aerospace"]],
+Architecture:["","Trades first, colleges second",["B.Arch","Interior Design","Landscape","Urban Planning","Conservation"],["SPA Delhi","CEPT Ahmedabad","Manipal"]],
+Defence:["","Trades first, academies second",["Army","Navy","Air Force","NDA","CDS","AFCAT"],["NDA Pune","IMA Dehradun","Indian Naval Academy"]],
+"Data Science":["","Trades first, colleges second",["Data Analyst","AI / ML","Data Engineering","Business Analytics","MLOps"],["IIT Bombay","IIT Delhi","IIIT Hyderabad"]],
+"PCB / BiPC":["","Trades first, Intermediate colleges only",["Doctor","Dentist","BPT (Physiotherapy)","Pharmacy","Nursing","Agriculture"],["Sri Chaitanya","Narayana","Government Intermediate"]],
+Doctor:["","Specialisations first, colleges second",["General Medicine","Surgery","Cardiology","Neurology","Paediatrics","Orthopaedics"],["AIIMS New Delhi","AIIMS Hyderabad","Kasturba Medical College"]],
+Dentist:["","BDS specialisations first",["Oral Surgery","Orthodontics","Cosmetic","Endodontics","Paediatric","Periodontics"],["AIIMS Delhi","Manipal Dental","SRM Dental"]],
+"BPT (Physiotherapy)":["","Specialisations first",["Sports Physio","Neuro Physio","Ortho Physio","Cardio Physio","Rehab Physio","Paediatric Physio"],["Manipal","KLE Belagavi","SRM Chennai","KIMS Hyderabad"]],
+Pharmacy:["","Trades first, colleges second",["Clinical Pharmacy","Industrial Pharmacy","Research","Quality"],["NIPER Hyderabad","Manipal","JSS Mysuru"]],
+Nursing:["","Trades first, colleges second",["ICU","Emergency","OT","Community","Mental Health"],["AIIMS New Delhi","Manipal Nursing","Christian Medical College"]],
+Agriculture:["","Trades first, colleges second",["Agronomy","Horticulture","Soil Science","Agribusiness","Plant Breeding"],["ICAR-IARI Delhi","Punjab Agricultural University","TNAU Coimbatore"]],
+PCMB:["","MPC + BiPC all trades, Intermediate colleges",["Engineering","Doctor","Data Science","BPT (Physiotherapy)","Architecture","Defence","Pharmacy"],["Sri Chaitanya","Narayana"]],
+Commerce:["▥","CEC / MEC, trades first",["CA","CS","Banking","Business","Finance"],["CEC / MEC Intermediate Colleges"]],
+CA:["","Trades first, institutes second",["Audit","Taxation","Accounting","Finance","Consulting"],["ICAI Delhi","ICAI Hyderabad","ICAI Chennai"]],
+CS:["","Trades first, institutes second",["Corporate Law","Compliance","Governance","Secretarial","Legal"],["ICSI Delhi","ICSI Chennai","ICSI Mumbai"]],
+Banking:["","Trades first",["Retail Banking","Investment Banking","Loans","Credit Risk","Treasury"]],
+Business:["","Trades first, BBA colleges",["Marketing","HR","Operations","Entrepreneurship","Sales"]],
+Finance:["","Trades first",["Investment","Stock Market","Financial Analyst","Insurance","Wealth Management"]],
+Arts:["🎨","Trades first, Intermediate colleges",["UPSC","Law","Design","Journalism","Psychology"],["Arts Intermediate Colleges"]],
+UPSC:["","Trades first",["IAS","IPS","IFS","IRS","State PSC"]],
+Law:["","Trades first, NLU colleges",["Advocate","Corporate Law","Criminal Law","Judge","Legal Advisor"]],
+Design:["","Trades first",["UI / UX","Graphic","Fashion","Interior","Animation"]],
+Journalism:["","Trades first",["Reporter","Anchor","Digital Media","Content Writer","Photojournalist"]],
+Psychology:["","Trades first",["Clinical","Counselling","Child","Industrial","Forensic"]],
+Polytechnic:["⚙","Top 5 + View All, Polycet, Diploma to B.Tech",["CSE","ECE","Mechanical","Civil","Electrical"],["Government Polytechnic Hyderabad"],["Automobile","Chemical","Mining","Metallurgy","Agriculture","Architecture","D.Pharm","Instrumentation","Textile","Biomedical"]],
+ITI:["🔧","Top 5 + View All, 13 trades, NCVT",["Electrician","Fitter","Welder","COPA","Mechanic"],["Government ITI Hyderabad"],["Turner","Machinist","Plumber","Carpenter","RAC","Diesel Mechanic","Draughtsman","Sewing Technology"]],
+Medical:["✚","Trades first, colleges second",["Doctor","Dentist","BPT (Physiotherapy)","Pharmacy","Nursing"],["AIIMS Hyderabad","AIIMS New Delhi"]],
+Degree:["🎓","Degree paths after 12th",["B.Sc","B.Com","BA","BCA","BBA"]],
+"After 10th":["","Science, Commerce, Arts, Polytechnic, ITI",["Science","Commerce","Arts","Polytechnic","ITI"]],
+"After 12th":["","Top 5 paths + View All, total 13",["Engineering","Medical","Degree","BCA","BBA"],[],["Pharmacy","Agriculture","Law","Nursing","Hotel Management","Design","CA","Defence"]]
+};
+let stack=[];const $=id=>document.getElementById(id);
+function nav(e){document.querySelectorAll("nav button").forEach(b=>b.className="");if(e)e.className="on"}
+function serv(){return `<div class="row"><h2>Uvanetra Services</h2></div>
+<div class="card" onclick="chat()"><b>Counselling • Admission Help</b><p>Scholarship Help • Campus Visit Booking<br>College is separate, Uvanetra is your guide.</p></div>
+<div class="cta"><button class="talk" onclick="chat()">🎧 Talk to Counsellor</button>
+<button class="apply" onclick="chat()">Apply Now →</button></div>`}
+function home(e){nav(e);stack=["home"];
+let paths=["Science","Commerce","Arts","Polytechnic","ITI","Engineering","Medical","Degree"];
+$("app").innerHTML=`<h1>Find your course.<br>Find your <span>college.</span></h1>
+<p class="sub">Expert counselling, verified colleges and clear guidance for every student.<br><b>Free counselling in English & Telugu</b></p>
+<div class="search"><input id="q" placeholder="Search colleges, courses, trades"><button onclick="search()">Search</button></div>
+<div class="trust"><span>🛡 Verified Colleges</span><span>👥 Free Counselling</span><span>🎓 All Courses Covered</span></div>
+<div class="big">
+<div class="bigcard" onclick="openP('After 10th')">📖<h3>After 10th</h3><p>Choose the right stream & course</p><b>Explore →</b></div>
+<div class="bigcard" onclick="openP('After 12th')">🎓<h3>After 12th</h3><p>Find UG courses & top colleges</p><b>Explore →</b></div></div>
+<div class="row"><h2>Explore by path</h2><a onclick="courses()">View all →</a></div>
+<div class="paths">${paths.map(s=>`<button class="path" onclick="openP('${s}')"><span>${D[s][0]}</span><b>${s}</b></button>`).join("")}</div>
+<div class="row"><h2>Top colleges near you</h2><a onclick="cols()">View all →</a></div>
+<p class="sub">📍 Hyderabad</p><div class="grid">
+<div class="col" onclick="college('VNR VJIET')"><div class="ph"></div><div><b>VNR VJIET</b><p>📍 Vasanth Nagar, Hyderabad</p><span class="pill">Engineering</span> <span class="pill">B.Tech</span><p>View Details →</p></div></div>
+<div class="col" onclick="college('CBIT Hyderabad')"><div class="ph g"></div><div><b>Chaitanya Bharathi Institute of Technology</b><p>📍 Gandipet, Hyderabad</p><span class="pill">Engineering</span> <span class="pill">B.Tech</span><p>View Details →</p></div></div></div>
+${serv()}`;scrollTo(0,0)}
+function card(n){return `<div class="card" onclick="openP('${n}')"><b>${n}</b><p>Tap to explore</p></div>`}
+function openP(n){let s=D[n];if(!s)return detail(n);stack.push(n);
+let h=`<button class="back" onclick="back()">← Back</button><h1 style="font-size:38px">${n}</h1>
+<p class="sub">${s[1]}</p><div class="tags"><span class="tag">Trade First</span><span class="tag">College Second</span><span class="tag">AICTE, UGC Approved</span><span class="tag">Telangana & AP</span></div>
+<div class="row"><h2>Explore Trades First</h2></div><div class="grid">${s[2].map(card).join("")}</div>`;
+if(s[4])h+=`<button class="view" onclick="$('more').classList.toggle('hide')">View All</button><div id="more" class="hide"><div class="grid">${s[4].map(card).join("")}</div></div>`;
+if(s[3]&&s[3].length)h+=`<div class="row"><h2>Top Colleges Near You</h2></div>`+s[3].map(c=>`<div class="card" onclick="college('${c}')"><b>🏫 ${c}</b><p>Fees, seats, hostel, placement</p></div>`).join("");
+h+=serv();$("app").innerHTML=h;scrollTo(0,0)}
+function detail(n){stack.push(n);
+$("app").innerHTML=`<button class="back" onclick="back()">← Back</button><h1 style="font-size:36px">${n}</h1>
+<p class="sub">Trade detail, same template for every trade.</p><div class="grid">
+<div class="card"><b>💼 Jobs</b><p>Career options</p></div><div class="card"><b>💰 Salary</b><p>Depends on skill</p></div>
+<div class="card"><b>⏳ Duration</b><p>Ask counsellor</p></div><div class="card"><b>✅ Eligibility</b><p>10th / 12th pass</p></div></div>
+<div class="card"><b>What You Will Learn</b><p>Practical skills and guidance</p></div>
+<div class="row"><h2>Colleges</h2></div><div class="card" onclick="cols()"><b>Top colleges for ${n}</b><p>Fees, seats, hostel, placement</p></div>${serv()}`}
+function cols(e){nav(e);stack.push("cols");
+let l=["VNR VJIET","CBIT Hyderabad","IIT Hyderabad","NIT Warangal","IIIT Hyderabad","Sri Chaitanya","Narayana","Government ITI Hyderabad","AIIMS Hyderabad"];
+$("app").innerHTML=`<button class="back" onclick="home()">← Back</button><h1 style="font-size:36px">Find Colleges & Courses</h1>
+<p class="sub">Intermediate • Polytechnic • ITI • MPC • BiPC • CEC • MEC</p>
+${l.map(c=>`<div class="card" onclick="college('${c}')"><b>🏫 ${c}</b><p>Fees, seats, hostel, placement</p></div>`).join("")}${serv()}`}
+function courses(e){nav(e);
+$("app").innerHTML=`<h1 style="font-size:36px">Courses</h1><p class="sub">Explore by path</p>
+<div class="grid">${["Science","Commerce","Arts","Polytechnic","ITI","Engineering","Medical","Degree"].map(card).join("")}</div>${serv()}`}
+function college(n){stack.push(n);
+$("app").innerHTML=`<button class="back" onclick="back()">← Back</button><div class="ph" style="border-radius:20px;height:170px"></div>
+<h1 style="font-size:34px;margin-top:18px">${n}</h1><p class="sub">College detail, same template for every college.</p>
+<div class="grid"><div class="card"><b>Fees</b><p>Ask counsellor</p></div><div class="card"><b>Seats</b><p>Ask counsellor</p></div>
+<div class="card"><b>Hostel</b><p>Details available</p></div><div class="card"><b>Placement</b><p>Career support</p></div></div>
+<div class="card"><b>Courses Offered</b><p>Top 3 + View All</p></div>${serv()}`}
+function chat(){
+$("app").innerHTML=`<button class="back" onclick="home()">← Back</button><h1 style="font-size:36px">Chat Your Doubts</h1>
+<p class="sub">AI Counsellor, Telugu or English.</p>
+<div class="bub">Namaste, nenu mee AI Counsellor ni. After 10th or After 12th?</div>
+<div class="quick">${["Science","Commerce","Arts","Polytechnic","ITI","Engineering","Medical"].map(s=>`<button onclick="openP('${s}')">${s}</button>`).join("")}</div>
+<div class="search"><input placeholder="Ask your doubt..."><button>↑</button></div>`}
+function simple(n,e){nav(e);$("app").innerHTML=`<h1 style="font-size:36px">${n}</h1><p class="sub">Next upgrade lo vastundi.</p>`}
+function back(){stack.pop();let p=stack[stack.length-1];if(!p||p=="home")home();else if(p=="cols")cols();else openP(p)}
+function search(){let q=$("q").value.toLowerCase();let f=Object.keys(D).find(k=>k.toLowerCase().includes(q));f?openP(f):chat()}
+home();
+</script></body></html>
