@@ -69,4 +69,80 @@ mpc:{title:"PCM / MPC",text:"Trades first, then Intermediate colleges only.",ite
 ["💻","Engineering","CSE, ECE, Mechanical","engineering"],["🏛️","Architecture","B.Arch, Interior","architecture"],["🪖","Defence","NDA, Army, Navy","defence"],["📈","Data Science","AI/ML, Analyst","datascience"]],
 colleges:[["Sri Chaitanya","Intermediate College"],["Narayana","Intermediate College"],["Vivekananda Junior College","Intermediate College"]]},
 engineering:{title:"Engineering",text:"Top 5 branches first.",items:[
-["💻","CSE","Software, AI"],["📡","ECE","Electronics"],["⚙️","Mechanical","Machines
+["💻","CSE","Software, AI"],["📡","ECE","Electronics"],["⚙️","Mechanical","Machines"],["🏗️","Civil","Construction"],["⚡","EEE","Electrical"]],
+more:[["🤖","AI / ML"],["📊","Data Science"],["🌐","IT"],["🧪","Chemical"],["✈️","Aeronautical"],["🧬","Biotechnology"],["🚗","Automobile"]],
+colleges:[["IIT Hyderabad","AICTE / UGC Approved"],["NIT Warangal","AICTE / UGC Approved"],["VNR VJIET","Hyderabad"]]},
+architecture:{title:"Architecture",text:"Trades first, colleges second.",items:[["🏛️","B.Arch"],["🛋️","Interior Design"],["🌳","Landscape"],["🏙️","Urban Planning"],["🏺","Conservation"]],
+colleges:[["SPA Delhi",""],["CEPT Ahmedabad",""],["Manipal",""]]},
+defence:{title:"Defence",text:"Trades first, academies second.",items:[["🪖","Army"],["⚓","Navy"],["✈️","Air Force"],["🎖️","NDA"],["⭐","CDS / AFCAT"]],
+colleges:[["NDA Pune",""],["IMA Dehradun",""],["Indian Naval Academy",""]]},
+datascience:{title:"Data Science",text:"Trades first, colleges second.",items:[["📊","Data Analyst"],["🤖","AI / ML"],["🛠️","Data Engineering"],["💼","Business Analytics"],["☁️","MLOps"]],
+colleges:[["IIT Bombay",""],["IIT Delhi",""],["IIIT Hyderabad",""]]},
+bipc:{title:"PCB / BiPC",text:"Trades first, then Intermediate colleges only.",items:[
+["🩺","Doctor","MBBS"],["🦷","Dentist","BDS"],["🦵","BPT","Physiotherapy"],["💊","Pharmacy","B.Pharm"],["🏥","Nursing","B.Sc Nursing"],["🌾","Agriculture","B.Sc Agriculture"]],
+colleges:[["Sri Chaitanya","Intermediate College"],["Narayana","Intermediate College"],["Government Intermediate","Intermediate College"]]},
+pcmb:{title:"PCMB",text:"All trades from MPC + BiPC together.",items:[
+["💻","Engineering"],["🩺","Doctor"],["📈","Data Science"],["🦵","BPT"],["🏛️","Architecture"],["🪖","Defence"],["💊","Pharmacy"]],
+colleges:[["Sri Chaitanya","Intermediate College"],["Narayana","Intermediate College"]]},
+commerce:{title:"Commerce",text:"CEC / MEC. Trades first, Intermediate colleges second.",items:[
+["🧾","CA","Chartered Accountant"],["📜","CS","Company Secretary"],["🏦","Banking",""],["💼","Business","BBA path"],["📈","Finance",""]],
+colleges:[["CEC / MEC Intermediate Colleges","Telangana & AP"]]},
+arts:{title:"Arts",text:"Trades first, Intermediate colleges second.",items:[
+["🏛️","UPSC","IAS, IPS"],["⚖️","Law","Advocate, Judge"],["✏️","Design","UI/UX, Fashion"],["📰","Journalism","Reporter, Anchor"],["🧠","Psychology","Counselling"]],
+colleges:[["Arts Intermediate Colleges","Telangana & AP"]]},
+polytechnic:{title:"Polytechnic",text:"Top 5 trades. Diploma to B.Tech lateral entry also possible. Polycet exam.",items:[
+["💻","CSE"],["📡","ECE"],["⚙️","Mechanical"],["🏗️","Civil"],["⚡","Electrical"]],
+more:[["🚗","Automobile"],["🧪","Chemical"],["⛏️","Mining"],["🔩","Metallurgy"],["🌾","Agriculture"],["🏛️","Architecture"],["💊","D.Pharm"]],
+colleges:[["Government Polytechnic Hyderabad","AICTE Approved"],["Polytechnic Colleges","Telangana & AP"]]},
+iti:{title:"ITI",text:"Top 5 trades first. NCVT certificate, job-ready skills.",items:[
+["🔌","Electrician","2 Years"],["🔧","Fitter","2 Years"],["🔥","Welder","1 Year"],["⌨️","COPA","1 Year"],["🚙","Mechanic","2 Years"]],
+more:[["🌀","Turner"],["🏭","Machinist"],["🚰","Plumber"],["🪚","Carpenter"],["❄️","RAC"],["⛽","Diesel Mechanic"],["📐","Draughtsman"],["🧵","Sewing Technology"]],
+colleges:[["Government ITI Hyderabad","NCVT"],["ITI Colleges","Telangana & AP"]]},
+after12:{title:"After 12th",text:"Top 5 paths first.",items:[
+["💻","Engineering","B.Tech","engineering"],["🩺","Medical","MBBS, BDS","bipc"],["🎓","Degree","B.Sc, B.Com, BA"],["🖥️","BCA","Computer Applications"],["💼","BBA","Business"]],
+more:[["💊","Pharmacy"],["🌾","Agriculture"],["⚖️","Law"],["🏥","Nursing"],["🏨","Hotel Management"],["✏️","Design"],["🧾","CA"],["🪖","Defence"]],
+colleges:[["IIT Hyderabad",""],["NIT Warangal",""],["Top Colleges","Telangana, AP & All India"]]},
+services:{title:"Uvanetra Services",text:"College is separate. Uvanetra is your service provider and guide.",items:[
+["🧭","Counselling","Free, English & Telugu"],["📝","Admission Help",""],["🎁","Scholarship Help",""],["🏫","Campus Visit Booking",""]]}
+};
+let historyStack=[];
+function card(i){return `<button class="card" onclick="tap('${i[1]}','${i[3]||''}')"><span>${i[0]}</span>${i[1]}${i[2]?`<small>${i[2]}</small>`:''}</button>`}
+function show(key,push=true){
+const s=D[key];if(!s)return;
+if(push)historyStack.push(key);
+let h='';
+if(key!=='home')h+=`<button class="back" onclick="goBack()">← Back</button>`;
+h+=`<div class="buddy"><div class="face">🤖👋</div><h1>${s.title}</h1><p>${s.text}</p>
+<div class="tags"><span class="tag">Trade First</span><span class="tag">College Second</span><span class="tag">Telangana & AP</span></div></div>`;
+if(key==='home')h+=`<div class="toggle"><button class="on">Trade First</button><button onclick="show('after12')">College Second</button></div>
+<input placeholder="🔍 Search colleges & courses..." onkeyup="filter(this.value)">`;
+h+=`<h2>Explore Trades First</h2><p class="sub">Tap a trade to see details</p><div class="grid">${s.items.map(card).join('')}</div>`;
+if(s.more)h+=`<button class="viewall" onclick="document.getElementById('more').classList.toggle('hidden')">View All (${s.items.length+s.more.length} total)</button>
+<div id="more" class="hidden"><input style="margin-top:14px" placeholder="🔍 Search trades..." onkeyup="filter(this.value)"><div class="grid">${s.more.map(card).join('')}</div></div>`;
+if(s.colleges)h+=`<h2>Top Colleges Near You</h2><p class="sub">AICTE, UGC Approved Colleges</p>`+
+s.colleges.map(c=>`<div class="college"><b>🏫 ${c[0]}</b><small>${c[1]||'Fees, Seats, Hostel, Placement details with counsellor'}</small></div>`).join('');
+h+=`<h2>Uvanetra Services</h2><p class="sub">Counselling • Admission Help • Scholarship Help • Campus Visit Booking</p>`;
+document.getElementById('app').innerHTML=h;window.scrollTo(0,0);
+}
+function tap(name,key){
+if(key&&D[key]){show(key);return}
+document.getElementById('app').innerHTML=`<button class="back" onclick="goBack()">← Back</button>
+<div class="buddy"><div class="face">🤖👋</div><h1>${name}</h1><p>Good choice. Here is the trade detail.</p></div>
+<div class="grid">
+<div class="card"><span>💼</span>Jobs<small>Good demand in Telangana, AP & All India</small></div>
+<div class="card"><span>💰</span>Salary<small>Depends on skill and college</small></div>
+<div class="card"><span>⏳</span>Duration<small>Ask counsellor for exact duration</small></div>
+<div class="card"><span>✅</span>Eligibility<small>10th / 12th pass</small></div>
+</div>
+<h2>What You Will Learn</h2><p class="sub">Practical skills, exams like JEE, NEET, EAMCET, Polycet where applicable, and career guidance.</p>
+<h2>Colleges For ${name}</h2>
+<div class="college"><b>🏫 Top Colleges</b><small>Fees, Seats, Hostel, Placement. Talk to counsellor for list near you.</small></div>
+<h2>Uvanetra Services</h2><p class="sub">Counselling • Admission Help • Scholarship Help • Campus Visit Booking</p>`;
+window.scrollTo(0,0);
+}
+function goBack(){historyStack.pop();show(historyStack[historyStack.length-1]||'home',false)}
+function filter(q){q=q.toLowerCase();document.querySelectorAll('.card').forEach(c=>c.style.display=c.textContent.toLowerCase().includes(q)?'block':'none')}
+show('home');
+</script>
+</body>
+</html>
