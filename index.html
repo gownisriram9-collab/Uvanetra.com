@@ -4,124 +4,69 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Uvanetra | Learn. Develop. Achieve.</title>
-<meta name="description" content="Uvanetra helps students and job seekers build skills and find direction.">
+<meta name="description" content="Uvanetra helps students choose courses and colleges after 10th and 12th.">
 <meta property="og:title" content="Uvanetra | Learn. Develop. Achieve.">
-<meta property="og:description" content="Uvanetra helps students and job seekers build skills and find direction.">
+<meta property="og:description" content="Trade first, College second. Free counselling in English and Telugu.">
 <meta property="og:image" content="https://uvanetra.com/assets/IMG-20261224-WA8774.jpg">
 <meta property="og:url" content="https://uvanetra.com/">
 <link rel="icon" href="assets/IMG-20261224-WA8774.jpg" type="image/jpeg">
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
-body{background:#f7f5ff;color:#221133}
-header{background:#fff;padding:14px 20px;display:flex;align-items:center;gap:12px;position:sticky;top:0;box-shadow:0 2px 10px #0001}
-header img{width:48px;height:48px;border-radius:12px;object-fit:cover}
-header b{font-size:24px;color:#5b21b6}
-header span{display:block;font-size:12px;color:#777}
-.hero{text-align:center;padding:55px 20px;background:linear-gradient(135deg,#5b21b6,#9333ea);color:#fff}
-.hero h1{font-size:38px;margin-bottom:12px}
-.hero p{font-size:17px;opacity:.92;max-width:600px;margin:auto}
-.btn{display:inline-block;background:#fff;color:#5b21b6;padding:13px 24px;border-radius:30px;text-decoration:none;font-weight:bold;margin:18px 5px 0}
-.btn.dark{background:#5b21b6;color:#fff}
-section{max-width:1000px;margin:auto;padding:38px 18px}
-h2{text-align:center;color:#5b21b6;font-size:28px;margin-bottom:8px}
-.sub{text-align:center;color:#666;margin-bottom:24px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px}
-.card{background:#fff;border-radius:16px;padding:22px 14px;text-align:center;box-shadow:0 3px 12px #5b21b61a;font-weight:bold}
-.card span{display:block;font-size:32px;margin-bottom:10px}
-.card small{display:block;color:#777;font-weight:normal;margin-top:7px;line-height:1.4}
-details{text-align:center;margin-top:18px}
-summary{color:#5b21b6;font-weight:bold;cursor:pointer;padding:10px}
-details .grid{margin-top:14px;text-align:left}
-input{width:100%;padding:15px;border:2px solid #ddd6fe;border-radius:30px;font-size:16px;outline:none}
-.cta{background:#5b21b6;color:#fff;text-align:center;border-radius:22px;padding:34px 20px}
-.cta h2{color:#fff}
-footer{text-align:center;padding:26px;color:#777;font-size:14px}
+body{background:#f4f1ff;color:#221133;max-width:520px;margin:auto;min-height:100vh}
+header{background:#fff;padding:12px 16px;display:flex;align-items:center;gap:10px;position:sticky;top:0;z-index:5;box-shadow:0 2px 10px #0001}
+header img{width:44px;height:44px;border-radius:12px;object-fit:cover}
+header b{font-size:22px;color:#5b21b6}
+header span{display:block;font-size:11px;color:#777}
+.lang{margin-left:auto;background:#ede9fe;color:#5b21b6;border:0;padding:8px 12px;border-radius:20px;font-weight:bold}
+main{padding:18px 16px 110px}
+.buddy{background:linear-gradient(135deg,#5b21b6,#0d9488);color:#fff;border-radius:22px;padding:22px;margin-bottom:18px}
+.buddy .face{font-size:52px}
+.buddy h1{font-size:27px;margin:8px 0}
+.buddy p{opacity:.93;line-height:1.5}
+.toggle{display:flex;background:#fff;border-radius:30px;padding:5px;margin-bottom:16px}
+.toggle button{flex:1;border:0;background:none;padding:11px;border-radius:25px;font-weight:bold;color:#5b21b6}
+.toggle button.on{background:#5b21b6;color:#fff}
+h2{color:#5b21b6;margin:20px 0 6px;font-size:21px}
+.sub{color:#666;font-size:14px;margin-bottom:12px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.card{background:#fff;border:0;border-radius:18px;padding:20px 12px;text-align:center;font-weight:bold;font-size:16px;box-shadow:0 3px 12px #5b21b61a;cursor:pointer;color:#221133}
+.card span{display:block;font-size:34px;margin-bottom:9px}
+.card small{display:block;color:#777;font-weight:normal;margin-top:6px;line-height:1.35}
+.wide{grid-column:1/-1}
+.viewall{width:100%;background:#ede9fe;color:#5b21b6;border:0;padding:14px;border-radius:16px;font-weight:bold;margin-top:12px;cursor:pointer}
+.college{background:#fff;border-radius:16px;padding:16px;margin-bottom:10px;box-shadow:0 3px 12px #5b21b61a}
+.college b{color:#0f766e}
+.college small{display:block;color:#777;margin-top:4px;line-height:1.4}
+.back{background:none;border:0;color:#5b21b6;font-weight:bold;font-size:16px;margin-bottom:12px;cursor:pointer}
+input{width:100%;padding:14px;border:2px solid #ddd6fe;border-radius:30px;font-size:16px;outline:none;margin-bottom:14px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.tag{background:#ccfbf1;color:#115e59;padding:7px 11px;border-radius:20px;font-size:13px;font-weight:bold}
+.bottom{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:100%;max-width:520px;background:#fff;padding:12px 16px;box-shadow:0 -3px 14px #0002;display:flex;gap:10px}
+.bottom a{flex:1;text-align:center;text-decoration:none;padding:14px;border-radius:30px;font-weight:bold}
+.talk{background:#5b21b6;color:#fff}
+.apply{background:#14b8a6;color:#fff}
+.hidden{display:none}
 </style>
 </head>
 <body>
 <header>
-<img src="assets/IMG-20261224-WA8774.jpg" alt="Uvanetra logo">
+<img src="assets/IMG-20261224-WA8774.jpg" alt="Uvanetra">
 <div><b>Uvanetra</b><span>Learn. Develop. Achieve.</span></div>
+<button class="lang">EN / తెలుగు</button>
 </header>
-
-<div class="hero">
-<h1>Find Your Right Path After School</h1>
-<p>Confused after 10th or 12th? Explore courses, colleges and careers with free guidance from Uvanetra.</p>
-<a class="btn" href="#after10">After 10th</a>
-<a class="btn" href="#after12">After 12th</a>
+<main id="app"></main>
+<div class="bottom">
+<a class="talk" href="#" onclick="show('services');return false">💬 Talk to Counsellor</a>
+<a class="apply" href="#" onclick="show('services');return false">Apply Now</a>
 </div>
-
-<section>
-<h2>Search Colleges / Courses</h2>
-<p class="sub">Type a course name, for example Engineering, ITI, BCA</p>
-<input id="search" placeholder="Search courses..." onkeyup="filterCards()">
-</section>
-
-<section id="after10">
-<h2>After 10th</h2>
-<p class="sub">Choose your stream</p>
-<div class="grid">
-<div class="card course"><span>🔬</span>Science<small>MPC, BiPC and more</small></div>
-<div class="card course"><span>📊</span>Commerce<small>Business, Accounts, CA path</small></div>
-<div class="card course"><span>🎨</span>Arts<small>Humanities and creative fields</small></div>
-<div class="card course"><span>🛠️</span>Polytechnic<small>Diploma engineering trades</small></div>
-<div class="card course"><span>⚙️</span>ITI<small>Electrician, Fitter, COPA and more</small></div>
-</div>
-</section>
-
-<section id="after12">
-<h2>After 12th</h2>
-<p class="sub">Top 5 paths</p>
-<div class="grid">
-<div class="card course"><span>💻</span>Engineering<small>CSE, ECE, Mechanical, Civil, EEE</small></div>
-<div class="card course"><span>🩺</span>Medical<small>MBBS, BDS and health courses</small></div>
-<div class="card course"><span>🎓</span>Degree<small>B.Sc, B.Com, BA</small></div>
-<div class="card course"><span>🖥️</span>BCA<small>Computer applications</small></div>
-<div class="card course"><span>💼</span>BBA<small>Business administration</small></div>
-</div>
-<details>
-<summary>View All Paths</summary>
-<div class="grid">
-<div class="card course"><span>💊</span>Pharmacy</div>
-<div class="card course"><span>🌾</span>Agriculture</div>
-<div class="card course"><span>⚖️</span>Law</div>
-<div class="card course"><span>🏥</span>Nursing</div>
-<div class="card course"><span>🏨</span>Hotel Management</div>
-<div class="card course"><span>✏️</span>Design</div>
-<div class="card course"><span>🧾</span>CA</div>
-<div class="card course"><span>🪖</span>Defence</div>
-</div>
-</details>
-</section>
-
-<section>
-<h2>Uvanetra Services</h2>
-<p class="sub">We guide you at every step</p>
-<div class="grid">
-<div class="card"><span>🧭</span>Counselling<small>Free career guidance</small></div>
-<div class="card"><span>📝</span>Admission Help<small>College selection and application</small></div>
-<div class="card"><span>🎁</span>Scholarship Help<small>Find scholarships you can apply for</small></div>
-<div class="card"><span>🏫</span>Campus Visit<small>Book a visit before you decide</small></div>
-</div>
-</section>
-
-<section>
-<div class="cta">
-<h2>Talk to a Counsellor</h2>
-<p>Not sure which course is right for you? Talk to us first. It is free.</p>
-<a class="btn" href="#after10">Apply Now</a>
-</div>
-</section>
-
-<footer>© 2026 Uvanetra. Learn. Develop. Achieve.</footer>
-
 <script>
-function filterCards(){
-let q=document.getElementById('search').value.toLowerCase();
-document.querySelectorAll('.course').forEach(c=>{
-c.style.display=c.textContent.toLowerCase().includes(q)?'block':'none';
-});
-}
-</script>
-</body>
-</html>
+const D={
+home:{title:"After 10th, kaunsa stream?",text:"Hi, I am Buddy 👋 Trade first, College second. First choose what you want to become, then we find the right college. Free counselling in English & Telugu.",items:[
+["🔬","Science","MPC, BiPC, PCMB","science"],["📊","Commerce","CEC, MEC","commerce"],["🎨","Arts","UPSC, Law, Design","arts"],["🛠️","Polytechnic","Diploma trades","polytechnic"],["⚙️","ITI","Job-ready trades","iti"],["🎓","After 12th","Engineering, Medical & more","after12"]]},
+science:{title:"Science",text:"Choose your group. JEE, NEET, EAMCET paths start here.",items:[
+["📐","PCM / MPC","Engineering, JEE, B.Tech","mpc"],["🧬","PCB / BiPC","Medical, NEET, Life Sciences","bipc"],["🔀","PCMB","Flexible, all exams","pcmb"]]},
+mpc:{title:"PCM / MPC",text:"Trades first, then Intermediate colleges only.",items:[
+["💻","Engineering","CSE, ECE, Mechanical","engineering"],["🏛️","Architecture","B.Arch, Interior","architecture"],["🪖","Defence","NDA, Army, Navy","defence"],["📈","Data Science","AI/ML, Analyst","datascience"]],
+colleges:[["Sri Chaitanya","Intermediate College"],["Narayana","Intermediate College"],["Vivekananda Junior College","Intermediate College"]]},
+engineering:{title:"Engineering",text:"Top 5 branches first.",items:[
+["💻","CSE","Software, AI"],["📡","ECE","Electronics"],["⚙️","Mechanical","Machines
