@@ -1,58 +1,79 @@
-<!DOCTYPE html>
-<html lang="en"><head>
+<!DOCTYPE html><html lang="en"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Uvanetra India | Your future, simplified.</title>
-<meta name="description" content="Trade first, college second. Courses and colleges after 10th and 12th. Free counselling in English and Telugu.">
-<meta property="og:title" content="Uvanetra India | Your future, simplified.">
-<meta property="og:description" content="After 10th and After 12th guidance. Telangana, AP and All India.">
+<meta property="og:title" content="Uvanetra India">
 <meta property="og:image" content="https://uvanetra.com/assets/IMG-20261224-WA8774.jpg">
-<meta property="og:url" content="https://uvanetra.com/">
 <link rel="icon" href="assets/IMG-20261224-WA8774.jpg">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:Inter,Arial,sans-serif}
-body{background:#f7f1e8;color:#17101f;max-width:520px;margin:auto;min-height:100vh}
-header{display:flex;align-items:center;padding:20px 20px 8px}
-.logo{font-size:34px;color:#3b1470;font-family:"Playfair Display",serif;font-weight:700}
-.logo i{color:#c9a24b;font-style:normal}
-.logo small{display:block;font-family:Inter;font-size:9px;letter-spacing:6px;color:#c9a24b;margin-left:42px}
-.bell{margin-left:auto;font-size:22px}.avatar{width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,#3b1470,#c9a24b);margin-left:14px;border:2px solid #c9a24b}
-main{padding:14px 20px 110px}
-.serif{font-family:"Playfair Display",serif}
-.hero{position:relative;padding:18px 0 8px}
-.hero h1{font-family:"Playfair Display",serif;font-size:52px;line-height:1.05;font-weight:600;max-width:330px}
-.hero h1:after{content:"";display:block;width:180px;height:3px;background:#c9a24b;border-radius:3px;margin-top:10px}
-.hero p{color:#5d5566;line-height:1.55;margin-top:16px;max-width:260px}
-.badge{position:absolute;right:0;bottom:28px;background:#fff;border-radius:16px;padding:12px 14px;box-shadow:0 10px 30px #3b147022;font-size:13px}
-.badge b{color:#3b1470}
-.search{display:flex;background:#fff;border:1px solid #eadfc9;border-radius:18px;padding:6px;margin:22px 0;box-shadow:0 8px 24px #3b147014}
-.search input{flex:1;border:0;outline:0;padding:12px;font-size:15px;background:none;min-width:0}
-.search button{background:#3b1470;color:#fff;border:0;border-radius:14px;padding:0 20px;font-size:18px;cursor:pointer}
-.toggle{display:flex;background:#e9e1f2;border-radius:16px;padding:5px}
-.toggle button{flex:1;border:0;background:none;padding:13px;border-radius:12px;font-weight:600;color:#5d5566;cursor:pointer}
-.toggle button.on{background:#fff;color:#3b1470;box-shadow:0 4px 14px #0001}
-.row{display:flex;justify-content:space-between;align-items:center;margin:28px 0 14px}
-.row h2{font-family:"Playfair Display",serif;font-size:27px;font-weight:600}
-.row a{color:#3b1470;font-weight:600;font-size:14px;cursor:pointer}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Inter,Arial}
+body{background:#f7f1e8;color:#17101f;max-width:520px;margin:auto}
+header{display:flex;padding:20px}.logo{font:700 34px "Playfair Display";color:#3b1470}
+.logo i{color:#c9a24b}.logo small{display:block;font:600 9px Inter;letter-spacing:6px;color:#c9a24b;margin-left:42px}
+.av{margin-left:auto;width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,#3b1470,#c9a24b);border:2px solid #c9a24b}
+main{padding:10px 20px 110px}h1{font:600 50px/1.05 "Playfair Display"}
+h1:after{content:"";display:block;width:170px;height:3px;background:#c9a24b;margin-top:10px}
+.sub{color:#5d5566;line-height:1.55;margin:14px 0}
+.search{display:flex;background:#fff;border:1px solid #eadfc9;border-radius:18px;padding:6px;margin:20px 0}
+.search input{flex:1;border:0;outline:0;padding:12px;min-width:0;background:none}
+.search button{background:#3b1470;color:#fff;border:0;border-radius:14px;padding:0 20px}
+.tog{display:flex;background:#e9e1f2;border-radius:16px;padding:5px}
+.tog button{flex:1;border:0;background:none;padding:13px;border-radius:12px;font-weight:700;color:#666}
+.tog .on{background:#fff;color:#3b1470}
+h2{font:600 27px "Playfair Display";margin:28px 0 14px}
 .streams{display:grid;grid-template-columns:repeat(5,1fr);gap:9px}
-.stream{background:#fffdf8;border:1px solid #eadfc9;border-radius:16px;padding:16px 4px;text-align:center;cursor:pointer;color:#17101f}
-.stream.on{border-color:#3b1470;background:#f3edff}
-.stream span{display:block;font-size:27px;color:#3b1470;margin-bottom:9px}
-.stream b{font-size:12px;display:block}.stream small{font-size:10px;color:#8a8095}
+.st{background:#fffdf8;border:1px solid #eadfc9;border-radius:16px;padding:16px 3px;text-align:center;cursor:pointer}
+.st span{display:block;font-size:27px;color:#3b1470;margin-bottom:8px}.st b{font-size:12px}.st small{display:block;font-size:10px;color:#888}
 .ai{background:radial-gradient(circle at 85% 30%,#7c3aed,#2a0a54 65%);color:#fff;border-radius:24px;padding:24px;margin-top:26px}
-.ai .tag{background:#c9a24b;color:#2a0a54;padding:6px 12px;border-radius:20px;font-size:11px;font-weight:700;letter-spacing:1px}
-.ai h2{font-family:"Playfair Display",serif;font-size:30px;line-height:1.2;margin:16px 0 8px;max-width:300px}
-.ai h2 i{color:#e8c87a}.ai p{color:#e9e1f2;font-size:14px;line-height:1.55}
-.ai button{background:#fff;color:#2a0a54;border:0;padding:12px 20px;border-radius:30px;font-weight:700;margin-top:18px;cursor:pointer}
-.colleges{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.college{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 8px 24px #3b147014;cursor:pointer}
-.photo{height:105px;background:linear-gradient(135deg,#3b1470,#c9a24b)}
-.photo.green{background:linear-gradient(135deg,#14532d,#c9a24b)}
-.college div{padding:13px}.college b{font-size:15px}.college p{font-size:12px;color:#8a8095;margin:4px 0 9px}
-.pill{background:#f3edff;color:#3b1470;font-size:11px;padding:5px 9px;border-radius:20px;font-weight:600;float:right}
-nav{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:100%;max-width:520px;background:#fffdf8;border-top:1px solid #eadfc9;display:flex;padding:10px 8px 16px;z-index:5}
-nav button{flex:1;background:none;border:0;color:#8a8095;font-size:12px;cursor:pointer}
-nav button span{display:block;font-size:21px;margin-bottom:3px}
-nav button.on{color:#3b1470;font-weight:700}
-.back{background:none;border:0;color:#3b1470;font-weight:700;font-size:16px;cursor:pointer;margin-bottom:16px}
-.card{background
+.ai h2{margin:0 0 8px}.ai i{color:#e8c87a}.ai p{color:#e9e1f2}
+.ai button{background:#fff;color:#2a0a54;border:0;padding:12px 20px;border-radius:30px;font-weight:700;margin-top:16px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.card{background:#fff;border:1px solid #eadfc9;border-radius:18px;padding:18px;margin-bottom:12px;cursor:pointer}
+.card b{color:#3b1470}.card p{color:#888;font-size:13px;margin-top:5px;line-height:1.5}
+.col{background:#fff;border-radius:18px;overflow:hidden;cursor:pointer}
+.ph{height:100px;background:linear-gradient(135deg,#3b1470,#c9a24b)}.ph.g{background:linear-gradient(135deg,#14532d,#c9a24b)}
+.col div{padding:13px}.col p{font-size:12px;color:#888;margin:4px 0}
+.back{background:none;border:0;color:#3b1470;font-weight:700;font-size:16px;margin-bottom:14px}
+.view{width:100%;background:#f3edff;color:#3b1470;border:0;padding:15px;border-radius:16px;font-weight:700;margin-bottom:14px}
+.hide{display:none}.tags{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.tag{background:#fff;border:1px solid #eadfc9;color:#3b1470;padding:7px 11px;border-radius:20px;font-size:12px;font-weight:600}
+nav{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:100%;max-width:520px;background:#fffdf8;border-top:1px solid #eadfc9;display:flex;padding:10px 8px 16px}
+nav button{flex:1;background:none;border:0;color:#888;font-size:12px}nav span{display:block;font-size:21px}
+nav .on{color:#3b1470;font-weight:700}
+.quick{display:flex;flex-wrap:wrap;gap:9px}.quick button{background:#fff;border:1px solid #3b1470;color:#3b1470;padding:10px 15px;border-radius:30px;font-weight:700}
+.bub{background:#f3edff;border-radius:18px;padding:15px;margin-bottom:16px;line-height:1.6}
+@media(max-width:420px){h1{font-size:43px}.streams{grid-template-columns:repeat(3,1fr)}}
+</style></head><body>
+<header><div class="logo"><i>U</i> Uvanetra<small>INDIA</small></div><div class="av"></div></header>
+<main id="app"></main>
+<nav><button class="on" onclick="home(this)"><span>⌂</span>Home</button>
+<button onclick="chat(this)"><span>◍</span>Chat</button>
+<button onclick="cols(this)"><span>▦</span>Colleges</button>
+<button onclick="simple('Saved',this)"><span>♡</span>Saved</button>
+<button onclick="simple('Profile',this)"><span>◎</span>Profile</button></nav>
+<script>
+const D={
+Science:["⚛","PCM • PCB","JEE, NEET, EAMCET paths",["PCM / MPC","PCB / BiPC","PCMB"]],
+"PCM / MPC":["","","Trades first, Intermediate colleges only",["Engineering","Architecture","Defence","Data Science"],["Sri Chaitanya","Narayana","Vivekananda Junior College"]],
+Engineering:["⚙","B.Tech","Branches first, colleges second",["CSE","ECE","Mechanical","Civil","EEE"],["IIT Hyderabad","NIT Warangal","VNR VJIET","IIIT Hyderabad"],["AI / ML","Data Science","IT","Chemical","Aeronautical","Biotechnology","Automobile","Aerospace"]],
+Architecture:["","","Trades first, colleges second",["B.Arch","Interior Design","Landscape","Urban Planning","Conservation"],["SPA Delhi","CEPT Ahmedabad","Manipal"]],
+Defence:["","","Trades first, academies second",["Army","Navy","Air Force","NDA","CDS","AFCAT"],["NDA Pune","IMA Dehradun","Indian Naval Academy"]],
+"Data Science":["","","Trades first, colleges second",["Data Analyst","AI / ML","Data Engineering","Business Analytics","MLOps"],["IIT Bombay","IIT Delhi","IIIT Hyderabad"]],
+"PCB / BiPC":["","","Trades first, Intermediate colleges only",["Doctor","Dentist","BPT (Physiotherapy)","Pharmacy","Nursing","Agriculture"],["Sri Chaitanya","Narayana","Government Intermediate"]],
+Doctor:["","","Specialisations first, colleges second",["General Medicine","Surgery","Cardiology","Neurology","Paediatrics","Orthopaedics"],["AIIMS New Delhi","AIIMS Hyderabad","Kasturba Medical College"]],
+Dentist:["","","BDS specialisations first",["Oral Surgery","Orthodontics","Cosmetic","Endodontics","Paediatric","Periodontics"],["AIIMS Delhi","Manipal Dental","SRM Dental"]],
+"BPT (Physiotherapy)":["","","Specialisations first",["Sports Physio","Neuro Physio","Ortho Physio","Cardio Physio","Rehab Physio","Paediatric Physio"],["Manipal","KLE Belagavi","SRM Chennai","KIMS Hyderabad"]],
+Pharmacy:["","","Trades first, colleges second",["Clinical Pharmacy","Industrial Pharmacy","Research","Quality"],["NIPER Hyderabad","Manipal","JSS Mysuru"]],
+Nursing:["","","Trades first, colleges second",["ICU","Emergency","OT","Community","Mental Health"],["AIIMS New Delhi","Manipal Nursing","Christian Medical College"]],
+Agriculture:["","","Trades first, colleges second",["Agronomy","Horticulture","Soil Science","Agribusiness","Plant Breeding"],["ICAR-IARI Delhi","Punjab Agricultural University","TNAU Coimbatore"]],
+PCMB:["","","MPC + BiPC all trades, Intermediate colleges",["Engineering","Doctor","Data Science","BPT (Physiotherapy)","Architecture","Defence","Pharmacy"],["Sri Chaitanya","Narayana"]],
+Commerce:["▥","Accounts • Eco","CEC / MEC, trades first",["CA","CS","Banking","Business","Finance"],["CEC / MEC Intermediate Colleges"]],
+CA:["","","Trades first, institutes second",["Audit","Taxation","Accounting","Finance","Consulting"],["ICAI Delhi","ICAI Hyderabad","ICAI Chennai"]],
+CS:["","","Trades first, institutes second",["Corporate Law","Compliance","Governance","Secretarial","Legal"],["ICSI Delhi","ICSI Chennai","ICSI Mumbai"]],
+Banking:["","","Trades first",["Retail Banking","Investment Banking","Loans","Credit Risk","Treasury"]],
+Business:["","","Trades first, BBA colleges",["Marketing","HR","Operations","Entrepreneurship","Sales"]],
+Finance:["","","Trades first",["Investment","Stock Market","Financial Analyst","Insurance","Wealth Management"]],
+Arts:["🎨","History • Lit.","Trades first, Intermediate colleges",["UPSC","Law","Design","Journalism","Psychology"],["Arts Intermediate Colleges"]],
+UPSC:["","","Trades first",["IAS","IPS","IFS","IRS","State PSC"]],
+Law:["","","Trades first, NLU colleges",["Advocate","Corporate Law","Criminal Law","Judge","Legal Advisor"]],
+Design:["","","Trades first",["UI / UX","Graphic","
