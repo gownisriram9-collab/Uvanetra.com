@@ -12,118 +12,142 @@
 <link rel="icon" href="logo.png" type="image/png">
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
-body{background:#f7f5ff;color:#221133}
-header{background:#fff;padding:14px 20px;display:flex;align-items:center;gap:12px;position:sticky;top:0;box-shadow:0 2px 10px #0001}
+body{background:#f7f5ff;color:#221133;padding-bottom:86px}
+header{background:#fff;padding:14px 20px;display:flex;align-items:center;gap:12px;position:sticky;top:0;box-shadow:0 2px 10px #0001;z-index:5}
 header img{width:58px;height:58px;border-radius:12px;object-fit:contain}
 header b{font-size:24px;color:#5b21b6}
 header span{display:block;font-size:12px;color:#777}
+.lang{margin-left:auto;background:#5b21b6;color:#fff;border:0;padding:9px 13px;border-radius:10px;font-weight:bold}
 .hero{text-align:center;padding:45px 20px 55px;background:linear-gradient(135deg,#5b21b6,#9333ea);color:#fff}
 .hero img{width:150px;height:150px;object-fit:contain;background:#fff;border-radius:50%;padding:8px;margin-bottom:18px}
 .hero h1{font-size:38px;margin-bottom:12px}
-.hero p{font-size:17px;opacity:.92;max-width:600px;margin:auto}
-.btn{display:inline-block;background:#fff;color:#5b21b6;padding:13px 24px;border-radius:30px;text-decoration:none;font-weight:bold;margin:18px 5px 0}
-.btn.dark{background:#5b21b6;color:#fff}
+.hero p{font-size:17px;opacity:.92;max-width:600px;margin:auto;line-height:1.5}
+.btn{display:inline-block;background:#fff;color:#5b21b6;padding:13px 24px;border-radius:30px;text-decoration:none;font-weight:bold;margin:18px 5px 0;border:0;font-size:16px;cursor:pointer}
 section{max-width:1000px;margin:auto;padding:38px 18px}
 h2{text-align:center;color:#5b21b6;font-size:28px;margin-bottom:8px}
-.sub{text-align:center;color:#666;margin-bottom:24px}
+.sub{text-align:center;color:#666;margin-bottom:24px;line-height:1.45}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px}
-.card{background:#fff;border-radius:16px;padding:22px 14px;text-align:center;box-shadow:0 3px 12px #5b21b61a;font-weight:bold}
+.card{background:#fff;border-radius:16px;padding:22px 14px;text-align:center;box-shadow:0 3px 12px #5b21b61a;font-weight:bold;cursor:pointer}
 .card span{display:block;font-size:32px;margin-bottom:10px}
 .card small{display:block;color:#777;font-weight:normal;margin-top:7px;line-height:1.4}
-details{text-align:center;margin-top:18px}
-summary{color:#5b21b6;font-weight:bold;cursor:pointer;padding:10px}
-details .grid{margin-top:14px;text-align:left}
+.view{width:100%;background:#ede9fe;color:#5b21b6;border:0;padding:15px;border-radius:16px;font-weight:bold;font-size:16px;margin-top:14px}
+.hide{display:none}
 input{width:100%;padding:15px;border:2px solid #ddd6fe;border-radius:30px;font-size:16px;outline:none}
 .cta{background:#5b21b6;color:#fff;text-align:center;border-radius:22px;padding:34px 20px}
-.cta h2{color:#fff}
+.cta h2{color:#fff}.cta p{line-height:1.5}
 footer{text-align:center;padding:26px;color:#777;font-size:14px}
+.back{background:none;border:0;color:#5b21b6;font-weight:bold;font-size:16px;margin:18px}
+.title{font-size:36px;text-align:center;color:#5b21b6;padding:0 16px;line-height:1.2}
+.buddy{width:110px;height:110px;object-fit:contain;display:block;margin:8px auto;background:#fff;border-radius:50%;padding:6px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding:0 16px}
+.tag{background:#ede9fe;color:#5b21b6;padding:7px 12px;border-radius:20px;font-size:13px;font-weight:bold}
+.quick{display:flex;flex-wrap:wrap;gap:9px;justify-content:center;padding:0 18px}
+.quick button{background:#fff;border:2px solid #5b21b6;color:#5b21b6;padding:10px 15px;border-radius:30px;font-weight:bold}
+.bub{background:#ede9fe;border-radius:18px;padding:17px;margin:0 18px 18px;line-height:1.55;max-width:700px}
+@media(min-width:700px){.bub{margin:0 auto 18px}}
+nav{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:100%;max-width:1000px;background:#fff;border-top:1px solid #e9e1ff;display:flex;padding:9px 4px 14px;z-index:6}
+nav button{flex:1;background:none;border:0;color:#777;font-size:12px}nav span{display:block;font-size:21px}
+nav .on{color:#5b21b6;font-weight:bold}
 </style>
 </head>
 <body>
 <header>
 <img src="logo.png" alt="Uvanetra Buddy logo">
 <div><b>Uvanetra</b><span>Learn. Develop. Achieve.</span></div>
+<button class="lang">EN / తెలుగు</button>
 </header>
-
-<div class="hero">
-<img src="logo.png" alt="Buddy">
-<h1>Find Your Right Path After School</h1>
-<p>Confused after 10th or 12th? Explore courses, colleges and careers with free guidance from Uvanetra.</p>
-<a class="btn" href="#after10">After 10th</a>
-<a class="btn" href="#after12">After 12th</a>
-</div>
-
-<section>
-<h2>Search Colleges / Courses</h2>
-<p class="sub">Type a course name, for example Engineering, ITI, BCA</p>
-<input id="search" placeholder="Search courses..." onkeyup="filterCards()">
-</section>
-
-<section id="after10">
-<h2>After 10th</h2>
-<p class="sub">Choose your stream</p>
-<div class="grid">
-<div class="card course"><span>🔬</span>Science<small>MPC, BiPC and more</small></div>
-<div class="card course"><span>📊</span>Commerce<small>Business, Accounts, CA path</small></div>
-<div class="card course"><span>🎨</span>Arts<small>Humanities and creative fields</small></div>
-<div class="card course"><span>🛠️</span>Polytechnic<small>Diploma engineering trades</small></div>
-<div class="card course"><span>⚙️</span>ITI<small>Electrician, Fitter, COPA and more</small></div>
-</div>
-</section>
-
-<section id="after12">
-<h2>After 12th</h2>
-<p class="sub">Top 5 paths</p>
-<div class="grid">
-<div class="card course"><span>💻</span>Engineering<small>CSE, ECE, Mechanical, Civil, EEE</small></div>
-<div class="card course"><span>🩺</span>Medical<small>MBBS, BDS and health courses</small></div>
-<div class="card course"><span>🎓</span>Degree<small>B.Sc, B.Com, BA</small></div>
-<div class="card course"><span>🖥️</span>BCA<small>Computer applications</small></div>
-<div class="card course"><span>💼</span>BBA<small>Business administration</small></div>
-</div>
-<details>
-<summary>View All Paths</summary>
-<div class="grid">
-<div class="card course"><span>💊</span>Pharmacy</div>
-<div class="card course"><span>🌾</span>Agriculture</div>
-<div class="card course"><span>⚖️</span>Law</div>
-<div class="card course"><span>🏥</span>Nursing</div>
-<div class="card course"><span>🏨</span>Hotel Management</div>
-<div class="card course"><span>✏️</span>Design</div>
-<div class="card course"><span>🧾</span>CA</div>
-<div class="card course"><span>🪖</span>Defence</div>
-</div>
-</details>
-</section>
-
-<section>
-<h2>Uvanetra Services</h2>
-<p class="sub">We guide you at every step</p>
-<div class="grid">
+<main id="app"></main>
+<footer>© 2026 Uvanetra. Learn. Develop. Achieve.</footer>
+<nav><button class="on" onclick="home(this)"><span>⌂</span>Home</button>
+<button onclick="cols(this)"><span>🏫</span>Colleges</button>
+<button onclick="courses(this)"><span>📚</span>Courses</button>
+<button onclick="chat(this)"><span>👁️</span>Buddy</button>
+<button onclick="profile(this)"><span>◎</span>Profile</button></nav>
+<script>
+const D={
+Science:["🔬","MPC, BiPC and more, JEE NEET EAMCET",["PCM / MPC","PCB / BiPC","PCMB"]],
+"PCM / MPC":["🔬","Trade first, Intermediate colleges only",["Engineering","Architecture","Defence","Data Science"],["Sri Chaitanya","Narayana","Vivekananda Junior College"]],
+Engineering:["💻","CSE, ECE, Mechanical, Civil, EEE, branch first",["CSE","ECE","Mechanical","Civil","EEE"],["IIT Hyderabad","NIT Warangal","VNR VJIET","CBIT Hyderabad","IIIT Hyderabad"],["AI / ML","Data Science","IT","Chemical","Aeronautical","Biotechnology","Automobile","Aerospace"]],
+CSE:["💻","Software trade",["Software Developer","Web Developer","App Developer","Cyber Security"]],
+ECE:["📡","Electronics trade",["VLSI","Embedded","Telecom","IoT","Robotics"]],
+Mechanical:["⚙️","Machines trade",["Design","Manufacturing","Automobile","Robotics"]],
+Civil:["🏗️","Construction trade",["Structural","Site Engineer","Survey","Transport"]],
+EEE:["⚡","Electrical trade",["Power Systems","Control","Electric Vehicles","Solar"]],
+Architecture:["🏛️","Trade first",["B.Arch","Interior Design","Landscape","Urban Planning"],["SPA Delhi","CEPT Ahmedabad","Manipal"]],
+Defence:["🪖","NDA, CDS, AFCAT",["Army","Navy","Air Force","NDA","CDS","AFCAT"],["NDA Pune","IMA Dehradun"]],
+"Data Science":["📊","Trade first",["Data Analyst","AI / ML","Data Engineering","Business Analytics"],["IIIT Hyderabad","IIT Bombay"]],
+"PCB / BiPC":["🧬","Trade first, Intermediate colleges only",["Doctor","Dentist","BPT (Physiotherapy)","Pharmacy","Nursing","Agriculture"],["Sri Chaitanya","Narayana"]],
+Doctor:["🩺","MBBS, NEET, specialisation first",["General Medicine","Surgery","Cardiology","Neurology","Paediatrics","Orthopaedics"],["AIIMS Hyderabad","AIIMS New Delhi"]],
+Dentist:["🦷","BDS, specialisation first",["Oral Surgery","Orthodontics","Cosmetic","Endodontics","Paediatric"]],
+"BPT (Physiotherapy)":["🏃","Specialisation first",["Sports Physio","Neuro Physio","Ortho Physio","Cardio Physio","Rehab Physio"]],
+Pharmacy:["💊","B.Pharm, trade first",["Clinical Pharmacy","Industrial Pharmacy","Research","Quality"],["NIPER Hyderabad","Manipal"]],
+Nursing:["🏥","B.Sc Nursing",["ICU","Emergency","OT","Community","Mental Health"]],
+Agriculture:["🌾","B.Sc Agriculture",["Agronomy","Horticulture","Soil Science","Agribusiness"]],
+PCMB:["🔬","MPC + BiPC all paths",["Engineering","Doctor","Data Science","Pharmacy","Defence"]],
+Commerce:["📊","Business, Accounts, CA path, CEC MEC",["CA","CS","Banking","Business","Finance"]],
+CA:["🧾","ICAI, trade first",["Audit","Taxation","Accounting","Finance","Consulting"]],
+CS:["⚖️","ICSI, trade first",["Corporate Law","Compliance","Governance","Legal"]],
+Banking:["🏦","Trade first",["Retail Banking","Investment Banking","Loans","Credit Risk"]],
+Business:["💼","Trade first",["Marketing","HR","Operations","Entrepreneurship"]],
+Finance:["💰","Trade first",["Investment","Stock Market","Financial Analyst","Insurance"]],
+Arts:["🎨","Humanities and creative fields",["UPSC","Law","Design","Journalism","Psychology"]],
+UPSC:["🏛️","Trade first",["IAS","IPS","IFS","IRS","State PSC"]],
+Law:["⚖️","BA LLB, CLAT",["Advocate","Corporate Law","Criminal Law","Judge"],["NALSAR Hyderabad","NLSIU Bengaluru"]],
+Design:["✏️","Trade first",["UI / UX","Graphic","Fashion","Interior","Animation"],["NID Ahmedabad","NIFT Delhi"]],
+Journalism:["📰","Trade first",["Reporter","Anchor","Digital Media","Content Writer"]],
+Psychology:["🧠","Trade first",["Clinical","Counselling","Child","Industrial"]],
+Polytechnic:["🛠️","Diploma engineering trades, Polycet, Top 5 + View All",["CSE","ECE","Mechanical","Civil","Electrical"],["Government Polytechnic Hyderabad"],["Automobile","Chemical","Mining","Metallurgy","Agriculture","D.Pharm","Instrumentation","Biomedical"]],
+Electrical:["⚡","Diploma trade",["Power","Maintenance","Solar","Control Panel"]],
+ITI:["⚙️","Electrician, Fitter, COPA and more, NCVT 13 trades",["Electrician","Fitter","Welder","COPA","Mechanic"],["Government ITI Hyderabad"],["Turner","Machinist","Plumber","Carpenter","RAC","Diesel Mechanic","Draughtsman","Sewing Technology"]],
+Electrician:["⚡","ITI trade",["House Wiring","Industrial","Solar","Maintenance"]],
+Fitter:["🔧","ITI trade",["Assembly","Maintenance","Machine Fitting"]],
+Welder:["🔥","ITI trade",["Arc Welding","Gas Welding","Fabrication"]],
+COPA:["💻","Computer Operator",["Data Entry","Office","Internet","Accounting"]],
+Mechanic:["🚗","ITI trade",["Motor Mechanic","Diesel","Two Wheeler","Four Wheeler"]],
+Medical:["🩺","MBBS, BDS and health courses",["Doctor","Dentist","BPT (Physiotherapy)","Pharmacy","Nursing"],["AIIMS Hyderabad"]],
+Degree:["🎓","B.Sc, B.Com, BA",["B.Sc","B.Com","BA","BCA","BBA"]],
+"B.Sc":["🔬","Science degree",["Physics","Chemistry","Maths","Computer Science"]],
+"B.Com":["📊","Commerce degree",["Accounting","Finance","Taxation","Banking"]],
+BA:["🎨","Arts degree",["English","History","Political Science","Economics"]],
+BCA:["🖥️","Computer applications",["Software","Web Development","Data Science","Cyber Security"]],
+BBA:["💼","Business administration",["Marketing","HR","Finance","Entrepreneurship"]],
+"Hotel Management":["🏨","Trade first",["Chef","Front Office","Housekeeping","Tourism"]],
+"After 10th":["🎒","Choose your stream",["Science","Commerce","Arts","Polytechnic","ITI"]],
+"After 12th":["🎓","Top 5 paths + View All, total 13",["Engineering","Medical","Degree","BCA","BBA"],[],["Pharmacy","Agriculture","Law","Nursing","Hotel Management","Design","CA","Defence"]]
+};
+let stack=[];const $=id=>document.getElementById(id);
+function nav(e){document.querySelectorAll("nav button").forEach(b=>b.className="");if(e)e.className="on"}
+function card(n){let s=D[n];return `<div class="card course" onclick="openP('${n}')"><span>${s?s[0]:"🎓"}</span>${n}<small>${s?s[1]:"Tap to explore"}</small></div>`}
+function colCard(c){return `<div class="card" onclick="college('${c}')"><span>🏫</span>${c}<small>Fees, seats, hostel, placement</small></div>`}
+function serv(){return `<section><h2>Uvanetra Services</h2><p class="sub">We guide you at every step</p><div class="grid">
 <div class="card"><span>🧭</span>Counselling<small>Free career guidance</small></div>
 <div class="card"><span>📝</span>Admission Help<small>College selection and application</small></div>
 <div class="card"><span>🎁</span>Scholarship Help<small>Find scholarships you can apply for</small></div>
-<div class="card"><span>🏫</span>Campus Visit<small>Book a visit before you decide</small></div>
-</div>
-</section>
-
-<section>
-<div class="cta">
-<h2>Talk to a Counsellor</h2>
-<p>Not sure which course is right for you? Talk to us first. It is free.</p>
-<a class="btn" href="#after10">Apply Now</a>
-</div>
-</section>
-
-<footer>© 2026 Uvanetra. Learn. Develop. Achieve.</footer>
-
-<script>
-function filterCards(){
-let q=document.getElementById('search').value.toLowerCase();
-document.querySelectorAll('.course').forEach(c=>{
-c.style.display=c.textContent.toLowerCase().includes(q)?'block':'none';
-});
-}
-</script>
-</body>
-</html>
+<div class="card"><span>🏫</span>Campus Visit<small>Book a visit before you decide</small></div></div></section>
+<section><div class="cta"><h2>Talk to a Counsellor</h2><p>Not sure which course is right for you? Talk to us first. It is free.</p>
+<button class="btn" onclick="chat()">Talk to Buddy</button><button class="btn" onclick="chat()">Apply Now</button></div></section>`}
+function home(e){nav(e);stack=["home"];
+$("app").innerHTML=`<div class="hero"><img src="logo.png" alt="Buddy">
+<h1>Find Your Right Path After School</h1>
+<p>Confused after 10th or 12th? Explore courses, colleges and careers with free guidance from Uvanetra.</p>
+<button class="btn" onclick="openP('After 10th')">After 10th</button>
+<button class="btn" onclick="openP('After 12th')">After 12th</button></div>
+<section><h2>Search Colleges / Courses</h2><p class="sub">Type a course name, for example Engineering, ITI, BCA</p>
+<input id="search" placeholder="Search courses..." onkeyup="filterCards()"></section>
+<section id="after10"><h2>After 10th</h2><p class="sub">Choose your stream</p>
+<div class="grid">${["Science","Commerce","Arts","Polytechnic","ITI"].map(card).join("")}</div></section>
+<section id="after12"><h2>After 12th</h2><p class="sub">Top 5 paths</p>
+<div class="grid">${["Engineering","Medical","Degree","BCA","BBA"].map(card).join("")}</div>
+<button class="view" onclick="openP('After 12th')">View All Paths</button></section>
+<section><h2>Top Colleges Near You</h2><p class="sub">Hyderabad</p>
+<div class="grid">${["VNR VJIET","CBIT Hyderabad","IIT Hyderabad","NIT Warangal"].map(colCard).join("")}</div></section>
+${serv()}`;scrollTo(0,0)}
+function openP(n){let s=D[n];if(!s)return detail(n);stack.push(n);
+let h=`<button class="back" onclick="back()">← Back</button><img class="buddy" src="logo.png">
+<h1 class="title">${s[0]} ${n}</h1><p class="sub" style="margin-top:10px">${s[1]}</p>
+<div class="tags"><span class="tag">Trade First</span><span class="tag">College Second</span><span class="tag">Free Counselling EN / Telugu</span></div>
+<section><h2>Explore Trades First</h2><p class="sub">Tap any card</p><div class="grid">${s[2].map(card).join("")}</div>`;
+if(s[4])h+=`<button class="view" onclick="$('more').classList.toggle('hide')">View All</button><div id="more" class="hide"><div class="grid" style="margin-top:14px">${s[4].map(card).join("")}</div></div>`;
+h+=`</section>`;
+if(s[3]&&s[3].length)h+=`<section><h2>Top Colleges Near You</h2><p class="sub">After trade selection</p><div class="grid">${s[3].map(colCard).join("")}</div></section>`;
+h+=serv
