@@ -1,84 +1,53 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="UVANETRA — Discover Potential. Develop Capabilities. Create Opportunities. Education, skills and career support in one connected ecosystem.">
-<title>UVANETRA | Discover. Develop. Achieve.</title>
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Uvanetra | Find Your Right Path After School</title>
+<meta property="og:title" content="Uvanetra">
+<meta property="og:image" content="https://uvanetra.com/assets/IMG-20261224-WA8774.jpg">
+<link rel="icon" href="assets/IMG-20261224-WA8774.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
 <style>
-:root{--navy:#10243a;--blue:#2457d6;--teal:#14a89a;--ink:#17283b;--muted:#637287;--paper:#f5f8fc;--line:#e3eaf2;--white:#fff;--gold:#f3b84b}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Arial,sans-serif;color:var(--ink);background:var(--white);line-height:1.6}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,92%);margin:auto}
-header{position:sticky;top:0;z-index:10;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:10px;font-weight:850;letter-spacing:.12em;color:var(--navy);font-size:1.2rem}.mark{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,var(--blue),var(--teal));display:grid;place-items:center;color:white;font-weight:900;letter-spacing:0}.links{display:flex;align-items:center;gap:25px;font-size:.92rem;color:#42536a}.links a:hover{color:var(--blue)}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:10px;background:var(--blue);color:white;font-weight:700;border:0;cursor:pointer;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.btn.outline{background:transparent;color:var(--navy);border:1px solid #b9c8dc}.menu{display:none;background:none;border:0;font-size:1.6rem}
-.hero{background:radial-gradient(circle at 85% 20%,#275edb55,transparent 28%),linear-gradient(120deg,#0e2238,#142f50 65%,#125d68);color:white;padding:92px 0 84px;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:55px}.eyebrow{display:inline-flex;align-items:center;gap:8px;color:#a9f0e7;font-weight:750;letter-spacing:.12em;text-transform:uppercase;font-size:.75rem}.hero h1{font-size:clamp(2.6rem,5.5vw,4.7rem);line-height:1.05;letter-spacing:-.045em;margin:18px 0}.hero h1 span{color:#71ded0}.hero p{font-size:1.12rem;color:#d5e0ec;max-width:630px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.hero .btn{background:var(--teal)}.hero .btn.outline{color:white;border-color:#ffffff70}.hero-card{background:#ffffff12;border:1px solid #ffffff30;border-radius:24px;padding:26px;backdrop-filter:blur(10px);box-shadow:0 25px 70px #07182b66}.orbit{height:250px;display:grid;place-items:center;position:relative}.core{width:132px;height:132px;border-radius:50%;display:grid;place-items:center;text-align:center;background:linear-gradient(145deg,#2b64e5,#15b6a5);font-weight:850;font-size:1.15rem;box-shadow:0 0 0 15px #ffffff12,0 0 0 34px #ffffff09}.node{position:absolute;background:#fff;color:var(--navy);padding:10px 13px;border-radius:12px;font-weight:750;font-size:.82rem;box-shadow:0 8px 25px #0002}.n1{top:4px;left:14px}.n2{top:20px;right:0}.n3{bottom:12px;left:5px}.n4{bottom:0;right:0}.hero-card small{color:#c6d7e8}.hero-card h3{margin:0 0 4px}.section{padding:82px 0}.section.soft{background:var(--paper)}.section-head{max-width:720px;margin-bottom:34px}.kicker{color:var(--teal);font-size:.76rem;font-weight:850;letter-spacing:.13em;text-transform:uppercase}.section h2{font-size:clamp(2rem,4vw,3rem);line-height:1.12;letter-spacing:-.035em;color:var(--navy);margin:10px 0 14px}.section-head p{color:var(--muted);font-size:1.05rem}.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.pillar,.service,.step,.audience{background:white;border:1px solid var(--line);border-radius:17px;padding:23px;box-shadow:0 8px 24px #18304a08}.iconbox{width:45px;height:45px;border-radius:13px;background:#eaf0ff;color:var(--blue);display:grid;place-items:center;font-size:1.35rem;margin-bottom:15px}.pillar h3,.service h3{margin:0 0 7px;color:var(--navy)}.pillar p,.service p{margin:0;color:var(--muted);font-size:.94rem}.services{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.service{padding:20px}.service .iconbox{background:#e9f8f6;color:#087f75}.service ul{padding-left:18px;margin:12px 0 0;color:#56677c;font-size:.88rem}.service li{margin:4px 0}.note{border-left:4px solid var(--gold);padding:14px 17px;background:#fff8e9;color:#6b552c;border-radius:0 10px 10px 0;margin-top:22px;font-size:.9rem}.path{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;counter-reset:phase}.step{position:relative;padding:21px 17px}.step:before{counter-increment:phase;content:"0" counter(phase);display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--navy);color:white;font-weight:800;margin-bottom:14px}.step h3{font-size:1rem;margin:0 0 6px}.step p{font-size:.87rem;color:var(--muted);margin:0}.audiences{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.audience{font-weight:700;color:var(--navy);display:flex;gap:10px;align-items:center}.audience span{font-size:1.3rem}.banner{background:linear-gradient(110deg,#1745a8,#0d8c83);color:white;border-radius:24px;padding:42px;display:flex;align-items:center;justify-content:space-between;gap:24px}.banner h2{color:white;margin:0 0 8px}.banner p{margin:0;color:#e1f1f5;max-width:650px}.banner .btn{background:white;color:var(--navy);white-space:nowrap}
-.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:35px}.contact-info{background:var(--navy);color:white;border-radius:20px;padding:30px}.contact-info h3{font-size:1.5rem;margin-top:0}.contact-info p{color:#d1ddeb}.contact-info .line{height:1px;background:#ffffff30;margin:22px 0}.form{border:1px solid var(--line);border-radius:20px;padding:28px}.field{margin-bottom:15px}.field label{display:block;font-weight:700;font-size:.88rem;margin-bottom:6px}.field input,.field select,.field textarea{width:100%;padding:12px 13px;border:1px solid #cfdae6;border-radius:9px;font:inherit;background:white}.field textarea{min-height:100px;resize:vertical}.form small{display:block;color:var(--muted);margin-top:12px}.footer{background:#0a1929;color:#d5dfeb;padding:36px 0}.footer-row{display:flex;justify-content:space-between;gap:25px;align-items:center}.footer strong{color:white;letter-spacing:.12em}.footer small{color:#a9b9ca}.mobile-cta{display:none}
-@media(max-width:900px){.links{gap:13px;font-size:.84rem}.services{grid-template-columns:repeat(2,1fr)}.path{grid-template-columns:repeat(3,1fr)}.audiences{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:680px){.nav{height:66px}.links{display:none;position:absolute;top:66px;left:0;right:0;background:white;padding:18px 5%;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.links.open{display:flex}.menu{display:block}.nav>.btn{display:none}.hero{padding:65px 0}.hero-grid{grid-template-columns:1fr;gap:28px}.hero-card{max-width:450px}.orbit{height:220px}.section{padding:60px 0}.pillars,.services{grid-template-columns:1fr}.path{grid-template-columns:1fr 1fr}.audiences{grid-template-columns:1fr 1fr}.banner{padding:28px;display:block}.banner .btn{margin-top:20px}.contact-grid{grid-template-columns:1fr}.footer-row{display:block}.footer small{display:block;margin-top:10px}.mobile-cta{display:block;position:fixed;bottom:12px;left:4%;right:4%;z-index:9;text-align:center;box-shadow:0 8px 25px #0003}.footer{padding-bottom:80px}}
-</style>
-</head>
-<body>
-<header><div class="wrap nav">
-<a class="brand" href="#home"><span class="mark">U</span> UVANETRA</a>
-<nav class="links" id="navlinks"><a href="#about">About</a><a href="#services">Our services</a><a href="#journey">Our approach</a><a href="#who">Who we support</a><a href="#contact">Contact</a></nav>
-<a class="btn" href="#contact">Get guidance</a><button class="menu" aria-label="Open menu" onclick="document.getElementById('navlinks').classList.toggle('open')">☰</button>
-</div></header>
-<main id="home">
-<section class="hero"><div class="wrap hero-grid">
-<div><div class="eyebrow">A learning, skills & opportunities ecosystem</div>
-<h1>Discover potential.<br><span>Build your future.</span></h1>
-<p>Education, practical skills and career opportunities should work together. UVANETRA helps learners explore their strengths, make informed choices and take their next step with greater confidence.</p>
-<div class="hero-actions"><a class="btn" href="#services">Explore our services</a><a class="btn outline" href="#about">Discover UVANETRA</a></div></div>
-<div class="hero-card"><div class="orbit"><div class="core">YOUR<br>FUTURE</div><div class="node n1">Discover</div><div class="node n2">Learn</div><div class="node n3">Experience</div><div class="node n4">Achieve</div></div><h3>One connected journey</h3><small>From understanding yourself to developing skills and finding opportunities.</small></div>
-</div></section>
-<section class="section" id="about"><div class="wrap">
-<div class="section-head"><div class="kicker">Why UVANETRA</div><h2>Your future deserves more than one decision.</h2><p>Many learners make important education and career choices without enough awareness, exposure or guidance. UVANETRA is being built to help close that gap — connecting learning with real-world skills and opportunities.</p></div>
-<div class="pillars">
-<div class="pillar"><div class="iconbox">◎</div><h3>Discover potential</h3><p>Understand interests, strengths, aspirations and circumstances before choosing a pathway.</p></div>
-<div class="pillar"><div class="iconbox">✦</div><h3>Develop capabilities</h3><p>Build academic, digital, creative, vocational and professional skills through learning and practice.</p></div>
-<div class="pillar"><div class="iconbox">↗</div><h3>Create opportunities</h3><p>Connect learners with mentors, institutions, applications, work experience and employment pathways.</p></div>
-</div></div></section>
-<section class="section soft" id="services"><div class="wrap">
-<div class="section-head"><div class="kicker">What we aim to offer</div><h2>One platform. Multiple pathways.</h2><p>Explore support across education, skill development, documentation and employment. Programmes will be introduced in phases and delivered directly or with qualified partner organisations.</p></div>
-<div class="services">
-<div class="service"><div class="iconbox">🧭</div><h3>Discovery & education</h3><p>Make informed education and career decisions.</p><ul><li>Career counselling and interest exploration</li><li>Academic pathway guidance</li><li>Course and institution information</li><li>Personal learning roadmaps</li></ul></div>
-<div class="service"><div class="iconbox">💻</div><h3>Digital skills academy</h3><p>Build confidence with everyday and future-ready technology.</p><ul><li>Computer fundamentals</li><li>MS Word, Excel and PowerPoint</li><li>Coding and programming foundations</li><li>Digital productivity tools</li></ul></div>
-<div class="service"><div class="iconbox">🎧</div><h3>Creative & entertainment</h3><p>Explore creative, event and entertainment careers.</p><ul><li>DJ skills and sound basics</li><li>Stage and event lighting</li><li>Event production skills</li><li>Bartending and beverage service</li></ul></div>
-<div class="service"><div class="iconbox">🛠️</div><h3>Vocational & professional</h3><p>Practical skills for employment and self-employment.</p><ul><li>Barbering and grooming</li><li>Pedicure and manicure</li><li>Tattooing, removal and piercing pathways</li><li>Hospitality and service skills</li></ul></div>
-<div class="service"><div class="iconbox">🚘</div><h3>Mobility & driving</h3><p>Training pathways through authorised providers.</p><ul><li>Two-wheeler and car driving</li><li>Commercial and heavy vehicles</li><li>Road-safety awareness</li><li>Licence and international permit guidance</li></ul></div>
-<div class="service"><div class="iconbox">💼</div><h3>Employment services</h3><p>Practical support to prepare and apply for work.</p><ul><li>Government and private job applications</li><li>Eligibility and vacancy information</li><li>CV and interview preparation</li><li>Internships and placement connections</li></ul></div>
-<div class="service"><div class="iconbox">📄</div><h3>Application assistance</h3><p>Guidance through important application processes.</p><ul><li>Scholarship applications</li><li>Passport application support</li><li>Visa application documentation support</li><li>Form-filling and application tracking</li></ul></div>
-<div class="service"><div class="iconbox">🤝</div><h3>Mentorship & experience</h3><p>Connect learning with real-world exposure.</p><ul><li>Mentors and industry interactions</li><li>Projects and practical exposure</li><li>Apprenticeships and internships</li><li>Career development and entrepreneurship</li></ul></div>
-</div>
-<div class="note"><strong>Important:</strong> UVANETRA provides guidance and application assistance, not guaranteed outcomes. Admissions, jobs, scholarships, passports, visas and driving licences are decided by the relevant institutions or authorities. Regulated training and services will be delivered through appropriately authorised providers.</div>
-</div></section>
-<section class="section" id="journey"><div class="wrap">
-<div class="section-head"><div class="kicker">How we plan to grow</div><h2>Start with guidance. Grow into an ecosystem.</h2><p>Our proposed phased approach allows us to test, learn and build responsibly before expanding into more specialised training.</p></div>
-<div class="path">
-<div class="step"><h3>Guidance first</h3><p>Student discovery, education pathways and application assistance.</p></div>
-<div class="step"><h3>Digital foundations</h3><p>Computer literacy, office software and introductory coding.</p></div>
-<div class="step"><h3>Career connections</h3><p>Job readiness, mentorship and employer partnerships.</p></div>
-<div class="step"><h3>Skills expansion</h3><p>Creative, entertainment, hospitality and vocational programmes.</p></div>
-<div class="step"><h3>Mobility & reach</h3><p>Driving-school partnerships and broader national or international support.</p></div>
-</div></div></section>
-<section class="section soft" id="who"><div class="wrap">
-<div class="section-head"><div class="kicker">Who we support</div><h2>Opportunities at every stage.</h2><p>UVANETRA is designed to support people as their education, skills and career goals evolve.</p></div>
-<div class="audiences">
-<div class="audience"><span>🎒</span> Class 10 students</div><div class="audience"><span>📚</span> Intermediate students</div><div class="audience"><span>🎓</span> College students</div><div class="audience"><span>🔎</span> Job seekers</div><div class="audience"><span>🧰</span> Vocational learners</div><div class="audience"><span>👩‍💻</span> Working professionals</div><div class="audience"><span>🌍</span> International aspirants</div><div class="audience"><span>🏫</span> Schools & institutions</div>
-</div></div></section>
-<section class="section"><div class="wrap"><div class="banner"><div><h2>Every learner deserves a clear next step.</h2><p>Whether you are choosing a course, learning a new skill or preparing for a job, begin by telling us what you want to achieve.</p></div><a class="btn" href="#contact">Start a conversation →</a></div></div></section>
-<section class="section" id="contact"><div class="wrap">
-<div class="section-head"><div class="kicker">Connect with UVANETRA</div><h2>Tell us what you are looking for.</h2><p>This prototype form demonstrates the enquiry experience. It does not yet send or store submissions.</p></div>
-<div class="contact-grid">
-<div class="contact-info"><h3>Let's plan your next step.</h3><p>For learners, parents, institutions and industry partners — we welcome conversations about education, skills and opportunities.</p><div class="line"></div><p><strong>Website</strong><br>uvanetra.com</p><p><strong>Our philosophy</strong><br>Discover Potential. Develop Capabilities. Create Opportunities.</p><p><strong>Our approach</strong><br>Student-first · Institution-supported · Industry-connected · Technology-enabled</p></div>
-<form class="form" onsubmit="event.preventDefault();document.getElementById('success').textContent='Thank you! This is a demo form. Connect a backend or enquiry service to receive submissions.';">
-<div class="field"><label for="name">Your name</label><input id="name" required placeholder="Enter your name"></div>
-<div class="field"><label for="email">Email or phone</label><input id="email" required placeholder="How can we reach you?"></div>
-<div class="field"><label for="interest">I'm interested in</label><select id="interest"><option>Education and career guidance</option><option>Digital skills training</option><option>Creative or vocational courses</option><option>Job application support</option><option>Scholarship / passport / visa assistance</option><option>Institution or industry partnership</option><option>Other</option></select></div>
-<div class="field"><label for="message">Tell us a little more</label><textarea id="message" placeholder="What would you like help with?"></textarea></div>
-<button class="btn" type="submit">Submit enquiry</button><small id="success" aria-live="polite"></small>
-</form></div></div></section>
-</main>
-<footer class="footer"><div class="wrap footer-row"><div><strong>UVANETRA</strong><div>Discover Potential. Develop Capabilities. Create Opportunities.</div></div><small>© <span id="year"></span> UVANETRA. Prototype website concept.</small></div></footer>
-<a class="btn mobile-cta" href="#contact">Get guidance</a>
-<script>document.getElementById('year').textContent=new Date().getFullYear();document.querySelectorAll('#navlinks a').forEach(a=>a.addEventListener('click',()=>document.getElementById('navlinks').classList.remove('open')));</script>
-</body></html>
+*{margin:0;padding:0;box-sizing:border-box;font-family:"Patrick Hand",Arial}
+body{background:#f6f2ff;color:#3b1470;max-width:520px;margin:auto}
+header{display:flex;align-items:center;gap:14px;padding:16px 20px;background:#fff}
+.logo{width:62px;height:62px;border-radius:16px;background:linear-gradient(135deg,#7c3aed,#4c1d95);color:#fff;font-size:42px;display:flex;align-items:center;justify-content:center}
+header h3{font-size:34px;color:#6d28d9;line-height:1}header p{color:#666;font-size:17px}
+main{padding-bottom:40px}
+.hero{background:linear-gradient(180deg,#7c3aed,#6d28d9);color:#fff;text-align:center;padding:48px 24px 54px}
+.hero h1{font-size:52px;line-height:1.15}
+.hero p{font-size:22px;line-height:1.45;margin:22px 0 30px}
+.hero button{background:#fff;color:#6d28d9;border:0;padding:15px 30px;border-radius:40px;font-size:24px;margin:0 6px;cursor:pointer}
+.sec{padding:34px 20px 8px;text-align:center}
+.sec h2{font-size:40px;color:#6d28d9}.sec p{color:#666;font-size:20px;line-height:1.4;margin:8px 0 20px}
+.search{background:#fff;border:2px solid #ddd0ff;border-radius:40px;padding:6px;display:flex}
+.search input{flex:1;border:0;outline:0;padding:13px 18px;font-size:20px;min-width:0;background:none}
+.search button{background:#6d28d9;color:#fff;border:0;border-radius:40px;padding:0 24px;font-size:20px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:13px;padding:0 20px}
+.card{background:#fff;border:2px solid #e9e1ff;border-radius:20px;padding:20px;margin:0 20px 13px;cursor:pointer;text-align:left}
+.grid .card{margin:0}.card b{font-size:24px;color:#6d28d9}.card p{color:#777;font-size:17px;line-height:1.35}
+.view{width:calc(100% - 40px);margin:4px 20px 16px;background:#ede9fe;color:#6d28d9;border:0;padding:15px;border-radius:18px;font-size:21px}
+.hide{display:none}.back{background:none;border:0;color:#6d28d9;font-size:21px;margin:18px 20px 0}
+.title{font-size:44px;text-align:center;padding:10px 20px 0}.sub{text-align:center;color:#666;font-size:20px;padding:6px 24px 18px;line-height:1.4}
+.tags{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding:0 20px 16px}
+.tag{background:#ede9fe;padding:6px 13px;border-radius:20px;font-size:16px}
+.cta{display:flex;gap:12px;padding:18px 20px}
+.cta button{flex:1;padding:15px;border-radius:18px;font-size:21px;cursor:pointer}
+.talk{background:#fff;border:2px solid #6d28d9;color:#6d28d9}.apply{background:#6d28d9;border:0;color:#fff}
+.quick{display:flex;flex-wrap:wrap;gap:9px;justify-content:center;padding:0 20px}
+.quick button{background:#fff;border:2px solid #6d28d9;color:#6d28d9;padding:10px 16px;border-radius:30px;font-size:19px}
+.bub{background:#ede9fe;border-radius:20px;padding:18px;margin:0 20px 18px;font-size:21px;line-height:1.45}
+</style></head><body>
+<header><div class="logo">U</div><div><h3>Uvanetra</h3><p>Learn. Develop. Achieve.</p></div></header>
+<main id="app"></main>
+<script>
+const D={
+Science:["JEE, NEET, EAMCET paths",["PCM / MPC","PCB / BiPC","PCMB"]],
+"PCM / MPC":["Trades first, Intermediate colleges only",["Engineering","Architecture","Defence","Data Science"],["Sri Chaitanya","Narayana","Vivekananda Junior College"]],
+Engineering:["Branches first, colleges second",["CSE","ECE","Mechanical","Civil","EEE"],["IIT Hyderabad","NIT Warangal","VNR VJIET","CBIT Hyderabad"],["AI / ML","Data Science","IT","Chemical","Aeronautical","Biotechnology","Automobile","Aerospace"]],
+Architecture:["Trades first, colleges second",["B.Arch","Interior Design","Landscape","Urban Planning","Conservation"],["SPA Delhi","CEPT Ahmedabad","Manipal"]],
+Defence:["Trades first, academies second",["Army","Navy","Air Force","NDA","CDS","AFCAT"],["NDA Pune","IMA Dehradun","Indian Naval Academy"]],
+"Data Science":["Trades first, colleges second",["Data Analyst","AI / ML","Data Engineering","Business Analytics","MLOps"],["IIT Bombay","IIT Delhi","IIIT Hyderabad"]],
+"PCB / BiPC":["Trades first, Intermediate colleges only",["Doctor","Dentist","BPT (Physiotherapy)","Pharmacy","Nursing","Agriculture"],["Sri Chaitanya","Narayana","Government Intermediate"]],
+Doctor:["Specialisations first, colleges second",["General Medicine","Surgery","Cardiology","Neurology","Paediatrics","Orthopaedics"],["AIIMS New Delhi","AIIMS Hyderabad","Kasturba Medical College"]],
+Dentist:["BDS specialisations first",["Oral Surgery","Orthodontics","Cosmetic","Endodontics","Paediatric","Periodontics"],["AIIMS Delhi","Manipal Dental","SRM Dental"]],
+"BPT (Physiotherapy)":["Specialisations first",["Sports Physio","Neuro Physio","Ortho Physio","Cardio Physio","Rehab Physio","Paediatric Physio"],["Manipal","KLE Belagavi","SRM Chennai","KIMS Hyderabad"]],
+Pharmacy:["Trades first, colleges second",["Clinical Pharmacy","Industrial Pharmacy","Research","Quality"],["NIPER Hyderabad
